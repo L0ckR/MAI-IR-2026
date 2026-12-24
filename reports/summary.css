@@ -1,0 +1,71 @@
+@page {
+  size: A4;
+  margin: 22mm 21mm 23mm 24mm;
+  @bottom-center {content: counter(page); font: 11pt "CMU Serif", "DejaVu Serif", serif}
+}
+@page:first {
+  counter-reset: page 0;
+  @bottom-center {content: none}
+}
+body {
+  margin: 0;
+  color: #080808;
+  font: 13pt/1.35 "CMU Serif", "Times New Roman", "DejaVu Serif", serif;
+}
+header, nav, section, .next {break-before: page}
+header {text-align: center; padding-top: 12mm}
+.university {font-size: 15pt; line-height: 1.15; font-weight: bold}
+.faculty {font-size: 13.6pt; font-weight: bold; margin-top: 14mm; line-height: 1.16}
+.subject {margin-top: 27mm; font-size: 16pt; font-weight: bold; line-height: 1.36}
+.topic {margin-top: 9mm; font-size: 15pt; font-weight: bold}
+.numbers {margin-top: 3mm; font-size: 12pt}
+header dl {display: grid; grid-template-columns: max-content max-content;
+  margin: 28mm 3mm 0 auto; justify-content: end; gap: 1mm 4mm; font-size: 13pt}
+dt {text-align: right}
+dd {text-align: left; margin: 0}
+.city {position: absolute; bottom: 10mm; left: 0; width: 100%; font-size: 14pt; font-weight: bold}
+h1, h2 {break-after: avoid; line-height: 1.17}
+h1 {font-size: 18pt; margin: 0 0 6.5mm}
+h2 {font-size: 14.5pt; margin: 5mm 0 2.8mm}
+.next > h2:first-child {margin-top: 0}
+p {text-align: justify; hyphens: auto; margin: 0 0 2.5mm; text-indent: 8mm; widows: 2; orphans: 2}
+h2 + p, h1 + p, .formula, .note {text-indent: 0}
+.formula {font-style: italic; text-align: center; margin: 3mm 0}
+a {color: inherit; text-decoration: none}
+a, code, .code {hyphens: none}
+code, pre {font: 10.7pt/1.26 "DejaVu Sans Mono", monospace}
+pre {padding: 2.4mm 0 2.4mm 3mm; margin: 3mm 0; border-left: .7pt solid #666;
+  white-space: pre-wrap; break-inside: avoid; tab-size: 4}
+table {border-collapse: collapse; width: 100%; margin: 4mm auto; font-size: 11.6pt;
+  line-height: 1.19; break-inside: avoid; font-variant-numeric: tabular-nums}
+td, th {padding: 1.6mm 1.9mm; vertical-align: top; text-align: right}
+td:first-child, th:first-child, .left td, .left th {text-align: left}
+tr:first-child {border-top: 1pt solid; border-bottom: .6pt solid}
+tr:last-child {border-bottom: 1pt solid}
+th {font-weight: bold; vertical-align: bottom}
+caption, figcaption {font-size: 11.7pt; font-style: italic; text-align: center}
+caption {padding-bottom: 2.6mm}
+figure {break-inside: avoid; margin: 4mm 0}
+svg {width: 100%; height: auto; display: block; margin: 0 auto 1.3mm}
+#lab01 .next, #lab03 .next, #lab04 .next, #lab17 .next {font-size: 12.35pt; line-height: 1.31}
+#lab01 .next h2, #lab17 .next h2 {margin-top: 3.8mm; margin-bottom: 2mm}
+#lab01 .next h2:first-child, #lab17 .next h2:first-child {margin-top: 0}
+#lab01 td, #lab01 th {padding: 1.15mm 2mm}
+#lab01 table {margin: 3.2mm 0}
+#queries table {font-size: 11pt; margin: 3.8mm 0}
+#queries td, #queries th {padding: 1mm 2mm}
+#queries p {font-size: 12pt; line-height: 1.3}
+nav a {display: block; margin: 0 0 6.3mm; font-size: 13.3pt}
+nav a::after {content: leader(".") target-counter(attr(href), page)}
+.toc-n {display: inline-block; width: 19mm; font-weight: bold}
+ol {padding-left: 9mm}
+li {padding-left: 1.5mm; margin: 3mm 0; line-height: 1.28}
+li a, .link {text-decoration: underline; text-underline-offset: 2pt}
+.note {font-size: 11.5pt; margin-top: 5mm; line-height: 1.3}
+.spacious {line-height: 1.395}
+.spacious h2 {margin-top: 6.5mm}
+@media screen {
+  body {margin: auto; max-width: 165mm; padding: 18mm}
+  header {position: relative; min-height: 240mm}
+  nav, section, .next {margin-top: 18mm}
+}

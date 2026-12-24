@@ -4,6 +4,8 @@ from html import escape
 from pathlib import Path
 from weasyprint import HTML
 
+from summary import summary
+
 TITLES = {
     "01": "Добыча корпуса документов",
     "02": "Поисковый робот",
@@ -85,8 +87,8 @@ def lab(n, title, name, group):
 </article>"""
 
 
-def render(filename, title, body):
-    source = f'<!doctype html><html lang="ru"><meta charset="utf-8"><title>{title}</title><style>{CSS}</style><body>{body}</body></html>'
+def render(filename, title, body, css=CSS):
+    source = f'<!doctype html><html lang="ru"><meta charset="utf-8"><title>{title}</title><style>{css}</style><body>{body}</body></html>'
     Path(f"output/html/{filename}.html").write_text(source)
     doc = HTML(string=source).render()
     doc.write_pdf(f"output/pdf/{filename}.pdf")
@@ -97,11 +99,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--name", default="Далгат Ибрагимов")
     parser.add_argument("--group", default="")
+    parser.add_argument("--date", default="", help="Date printed on the summary cover")
     args = parser.parse_args()
     for folder in ("output/html", "output/pdf"):
         Path(folder).mkdir(exist_ok=True, parents=True)
-    sections = []
     for n, title in TITLES.items():
-        sections.append(lab(n, title, args.name, args.group))
-        render(f"lab-{n}", title, sections[-1])
-    render("MAI-IR", "Информационный поиск • МАИ", "".join(sections))
+        render(f"lab-{n}", title, lab(n, title, args.name, args.group))
+    render("MAI-IR", "Информационный поиск по медицинским статьям",
+           summary(TITLES, args.name, args.group, args.date),
+           Path("reports/summary.css").read_text())
