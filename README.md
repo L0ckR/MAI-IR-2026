@@ -15,9 +15,11 @@
 ## Запуск
 
 Нужны Linux или WSL, компилятор C++17, CMake от 3.16, Bash и Python от 3.11.
-Робот использует PyYAML. Для пересборки PDF нужны WeasyPrint, системная
-библиотека Pango и шрифты DejaVu Sans и CMU Serif. На машине с установленным PyYAML
-для запуска тестов достаточно команды `./check.sh`.
+Для робота и его тестов нужны PostgreSQL (утилиты `initdb` и `pg_ctl`),
+PyYAML и Psycopg 3. На Ubuntu серверные утилиты можно установить командой
+`sudo apt install postgresql`. Робота и тесты запускайте от обычного пользователя.
+Для пересборки PDF нужны WeasyPrint, системная библиотека Pango и шрифты
+DejaVu Sans и CMU Serif.
 
 ```bash
 python3 -m venv .venv
@@ -26,10 +28,19 @@ python3 -m pip install -r requirements.txt
 ./check.sh
 ```
 
-Сценарий собирает бинарный файл `build/ir` и запускает две программы C++ и
-23 теста Python на малых примерах. Для робота и веб-формы нужны локальные
-сокеты 127.0.0.1. Внешняя сеть и большой корпус для тестов не требуются.
-Протокол измеренного прогона находится в [results/tests.txt](results/tests.txt).
+Сценарий собирает `build/ir` и запускает три группы CTest и 25 тестов Python.
+Робот работает с временной базой PostgreSQL. HTTP-серверы используют
+`127.0.0.1`. Внешняя сеть и большой корпус для тестов не требуются.
+Протокол прогона находится в [results/tests.txt](results/tests.txt).
+
+После сборки проверки можно запустить по отдельности. В [тестах текста](tests/text_test.cpp)
+используется стандартный `assert`, который остаётся активным в Release.
+
+```bash
+build/text_test tokenization    # ЛР 3, 16 проверок
+build/text_test stemming        # ЛР 4, 34 проверки
+python3 tests/test_crawler.py -v  # ЛР 2, 8 тестов
+```
 
 ### Полный эксперимент
 
@@ -84,10 +95,22 @@ build/ir scan data/index.bin
 | 8, 13. Поиск | [Парсер и TF-IDF](src/search.cpp), [веб-форма](scripts/web.py) |
 | 17. Тесты | [Модульные и функциональные проверки](tests), [запуск](check.sh) |
 
-Робот работает с HTML. Для отдельного прогона скопируйте
-[пример настроек](results/crawler/plos.yaml) в каталог для данных и выполните
-`python3 scripts/crawler.py data/plos.yaml`. Файлы SQLite и TSV появятся рядом
-с конфигурацией. Массовую выборку формирует скрипт корпуса из открытых архивов.
+### Запуск робота
+
+Для обхода трёх статей PLOS Medicine используйте [пример настроек](results/crawler/plos.yaml).
+Выполните из корня проекта с активным виртуальным окружением.
+
+```bash
+mkdir -p data/crawler
+cp -n results/crawler/plos.yaml data/crawler/plos.yaml
+python3 scripts/crawler.py data/crawler/plos.yaml
+```
+
+Робот сам запускает PostgreSQL и сохраняет базу в `data/crawler/pgdata/`,
+а текст выгружает в `data/crawler/plos.tsv`. Повторный запуск с тем же YAML
+продолжает обход. Параметры подключения к отдельному серверу описаны
+[в инструкции к ЛР 2](docs/crawler.md). Основной корпус из 63 084 статей
+формирует отдельный скрипт из архивов peS2o.
 
 ## Как читать результаты
 

@@ -3,9 +3,9 @@
 import argparse
 import hashlib
 import re
-import sqlite3
 import sys
 import time
+from contextlib import contextmanager
 from html.parser import HTMLParser
 from http.client import HTTPException
 from pathlib import Path
@@ -14,7 +14,13 @@ from urllib.parse import quote, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from urllib.robotparser import RobotFileParser
 
+import psycopg
 import yaml
+
+if __package__:
+    from .pg_local import local_postgres
+else:
+    from pg_local import local_postgres
 
 AGENT = "MAIIRBot"
 MAX_BYTES = 8 * 1024 * 1024
@@ -75,6 +81,38 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+@contextmanager
+def database(settings, root):
+    """Use a managed local cluster or a regular libpq connection from YAML."""
+    if "local_dir" in settings:
+        if set(settings) != {"local_dir"}:
+            raise ValueError("db.local_dir cannot be combined with server options")
+        with local_postgres(root / settings["local_dir"]) as params:
+            with psycopg.connect(**params, autocommit=True) as db:
+                yield db
+    else:
+        if "path" in settings or not settings:
+            raise ValueError("Specify db.local_dir or PostgreSQL connection parameters")
+        with psycopg.connect(**settings, autocommit=True) as db:
+            yield db
+
+
+def initialize(db):
+    db.execute("""
+        CREATE TABLE IF NOT EXISTS queue (
+            id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+            url TEXT NOT NULL UNIQUE, depth INTEGER NOT NULL,
+            due DOUBLE PRECISION NOT NULL DEFAULT 0, etag TEXT, modified TEXT);
+        CREATE INDEX IF NOT EXISTS schedule ON queue(due, depth, id);
+        CREATE TABLE IF NOT EXISTS pages (
+            id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+            url TEXT NOT NULL UNIQUE, source TEXT NOT NULL,
+            fetched_at BIGINT NOT NULL, html BYTEA NOT NULL, digest BYTEA NOT NULL,
+            title TEXT NOT NULL, body TEXT NOT NULL);
+        CREATE INDEX IF NOT EXISTS by_hash ON pages(digest);
+    """)
+
+
 def crawl(db, cfg):
     logic = cfg["logic"]
     delay, refresh = float(logic["delay"]), float(logic["refresh_seconds"])
@@ -87,22 +125,14 @@ def crawl(db, cfg):
     origin = urljoin(seeds[0], "/")
     if any(not url.startswith(origin) for url in seeds):
         raise ValueError("Use a separate database for each origin")
-    db.executescript("""
-        CREATE TABLE IF NOT EXISTS queue (
-            url TEXT PRIMARY KEY, depth INTEGER NOT NULL, due REAL DEFAULT 0,
-            etag TEXT, modified TEXT);
-        CREATE INDEX IF NOT EXISTS schedule ON queue(due, depth);
-        CREATE TABLE IF NOT EXISTS pages (
-            url TEXT PRIMARY KEY, source TEXT, fetched_at INTEGER, html BLOB,
-            digest BLOB, title TEXT, body TEXT);
-        CREATE INDEX IF NOT EXISTS by_hash ON pages(digest);
-    """)
-    with db:
+    with db.transaction():
+        initialize(db)
         previous = db.execute("SELECT url FROM queue LIMIT 1").fetchone()
         if previous and not previous[0].startswith(origin):
             raise ValueError("Use a separate database for each origin")
-        db.executemany("INSERT OR IGNORE INTO queue(url,depth) VALUES(?,0)",
-                       [(seed,) for seed in seeds])
+        with db.cursor() as cur:
+            cur.executemany("INSERT INTO queue(url,depth) VALUES(%s,0) ON CONFLICT(url) DO NOTHING",
+                            [(seed,) for seed in seeds])
 
     opener = build_opener(NoRedirect)
     last_request = 0
@@ -120,8 +150,8 @@ def crawl(db, cfg):
     start = time.time()
     for i in range(limit):
         row = db.execute("""SELECT url,depth,etag,modified FROM queue
-                            WHERE due <= ? AND depth <= ?
-                            ORDER BY due,depth,rowid LIMIT 1""", (start, depth_limit)).fetchone()
+                            WHERE due <= %s AND depth <= %s
+                            ORDER BY due,depth,id LIMIT 1""", (start, depth_limit)).fetchone()
         if not row:
             break
         url, depth, etag, modified = row
@@ -162,10 +192,12 @@ def crawl(db, cfg):
             page, status = None, str(error)
         print(status, url, file=sys.stderr)
         # Either both the page and its outgoing links are committed, or neither is.
-        with db:
+        with db.transaction():
             if page:
-                db.execute("""INSERT INTO pages VALUES(?,?,?,?,?,?,?)
+                db.execute("""INSERT INTO pages(url,source,fetched_at,html,digest,title,body)
+                              VALUES(%s,%s,%s,%s,%s,%s,%s)
                               ON CONFLICT(url) DO UPDATE SET html=excluded.html,
+                              source=excluded.source,
                               digest=excluded.digest, fetched_at=excluded.fetched_at,
                               title=excluded.title, body=excluded.body
                               WHERE pages.digest != excluded.digest""",
@@ -175,10 +207,22 @@ def crawl(db, cfg):
                 for href in links:
                     child = normalize(url, href)
                     if child and child.startswith(origin):
-                        db.execute("INSERT OR IGNORE INTO queue(url,depth) VALUES(?,?)",
+                        db.execute("INSERT INTO queue(url,depth) VALUES(%s,%s) "
+                                   "ON CONFLICT(url) DO NOTHING",
                                    (child, depth + 1))
-            db.execute("UPDATE queue SET due=?,etag=?,modified=? WHERE url=?",
+            db.execute("UPDATE queue SET due=%s,etag=%s,modified=%s WHERE url=%s",
                        (time.time() + refresh, etag, modified, url))
+
+
+def export_pages(db, path):
+    # Stream results in insertion order, keeping the first URL for each HTML digest.
+    with db.transaction(), db.cursor(name="export_pages") as cur:
+        cur.execute("""SELECT url,title,body FROM pages
+                       WHERE id IN (SELECT min(id) FROM pages GROUP BY digest)
+                       ORDER BY id""")
+        with path.open("w", encoding="utf-8") as out:
+            for record in cur:
+                print(*record, sep="\t", file=out)
 
 
 def main():
@@ -186,20 +230,16 @@ def main():
     parser.add_argument("config", type=Path)
     path = parser.parse_args().config
     cfg = yaml.safe_load(path.read_text(encoding="utf-8"))
-    database = path.parent / cfg["db"]["path"]
     export = path.parent / cfg["export"]
-    if export.resolve() in (database.resolve(), path.resolve()):
-        raise ValueError("Export path must differ from the database and config paths")
-    db = sqlite3.connect(database)
-    try:
+    if export.resolve() == path.resolve():
+        parser.error("Export and config paths must differ")
+    if "local_dir" in cfg["db"]:
+        pgdata = (path.parent / cfg["db"]["local_dir"]).resolve()
+        if export.resolve().is_relative_to(pgdata):
+            parser.error("Export must be outside PostgreSQL data directory")
+    with database(cfg["db"], path.parent) as db:
         crawl(db, cfg)
-        with export.open("w", encoding="utf-8") as out:
-            for record in db.execute("""SELECT url,title,body FROM pages WHERE rowid IN
-                                        (SELECT min(rowid) FROM pages GROUP BY digest)
-                                        ORDER BY rowid"""):
-                print(*record, sep="\t", file=out)
-    finally:
-        db.close()
+        export_pages(db, export)
 
 
 if __name__ == "__main__":

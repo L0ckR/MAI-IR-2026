@@ -1,5 +1,5 @@
 db:
-  path: plos.sqlite
+  local_dir: pgdata
 source:
   name: PLOS Medicine
   seed:

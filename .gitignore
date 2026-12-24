@@ -73,3 +73,5 @@ Testing/
 /output/
 __pycache__/
 .venv/
+pgdata/
+/results/crawler/plos.tsv

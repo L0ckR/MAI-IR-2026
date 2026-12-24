@@ -1,44 +1,61 @@
+// These tests also run in Release builds, where CMake defines NDEBUG.
+#ifdef NDEBUG
+#undef NDEBUG
+#endif
+#include <cassert>
 #include "text.h"
 #include <stdio.h>
 #include <string.h>
 
-static int failures;
+static void test_tokenization() {
+    const char *cursor = " \tЁЖ, ёлка. Ая 5G wi-fi don't 🇷🇺 Я123A!\n";
+    char token[128];
+    const char *tokens[] = {"еж", "елка", "ая", "5g", "wi", "fi", "don", "t", "я123a"};
+    for (const char *expected : tokens) {
+        bool found = next_token(cursor, token, sizeof token);
+        if (!found || strcmp(token, expected) != 0)
+            fprintf(stderr, "Expected token '%s', got '%s'\n", expected, found ? token : "<end>");
+        assert(found && strcmp(token, expected) == 0);
+        printf("[OK] %s\n", token);
+    }
+    bool found = next_token(cursor, token, sizeof token);
+    assert(!found && !*cursor);
+    puts("[OK] end of input");
 
-static void check(bool passed, const char *label) {
-    printf("[%s] %s\n", passed ? "OK" : "FAIL", label);
-    if (!passed) ++failures;
+    cursor = "\xd0:\xf0\x80\x80\x80😀\xd1";
+    found = next_token(cursor, token, sizeof token);
+    assert(!found && !*cursor);
+    puts("[OK] skip invalid UTF-8 and emoji");
+
+    cursor = "ББа3 я A B c";
+    found = next_token(cursor, token, 4);
+    assert(found && strcmp(token, "б") == 0);
+    puts("[OK] truncate at a full UTF-8 character");
+    found = next_token(cursor, token, 3);
+    assert(found && strcmp(token, "я") == 0);
+    puts("[OK] discard overflow, exact fit");
+    found = next_token(cursor, token, 1);
+    assert(found && token[0] == 0);
+    puts("[OK] only room for NUL");
+    found = next_token(cursor, nullptr, 0);
+    assert(found);
+    puts("[OK] skip without writing");
+    found = next_token(cursor, token, 2);
+    assert(found && strcmp(token, "c") == 0 && !*cursor);
+    puts("[OK] last word without delimiter");
 }
 
 static void expect_stem(const char *token, const char *expected) {
     char word[128];
     snprintf(word, sizeof word, "%s", token);
     stem(word);
-    bool ok = strcmp(word, expected) == 0;
-    printf("[%s] stem(%s) = %s", ok ? "OK" : "FAIL", token, word);
-    if (!ok) {
-        ++failures;
-        printf(" (expected %s)", expected);
-    }
-    putchar('\n');
+    if (strcmp(word, expected) != 0)
+        fprintf(stderr, "stem('%s'): expected '%s', got '%s'\n", token, expected, word);
+    assert(strcmp(word, expected) == 0);
+    printf("[OK] stem(%s) = %s\n", token, *word ? word : "<empty>");
 }
 
-int main() {
-    const char *cursor = " \tЁЖ, ёлка. Ая 5G wi-fi don't 🇷🇺 Я123A!\n";
-    char token[128];
-    const char *tokens[] = {"еж", "елка", "ая", "5g", "wi", "fi", "don", "t", "я123a"};
-    for (const char *expected : tokens) {
-        check(next_token(cursor, token, sizeof token) && !strcmp(token, expected), expected);
-    }
-    check(!next_token(cursor, token, sizeof token) && *cursor == 0, "end of input");
-    cursor = "\xd0:\xf0\x80\x80\x80😀\xd1";
-    check(!next_token(cursor, token, sizeof token) && !*cursor, "skip invalid UTF-8 and emoji");
-    cursor = "ББа3 я A B c";
-    check(next_token(cursor, token, 4) && !strcmp(token, "б"), "truncate at a full UTF-8 character");
-    check(next_token(cursor, token, 3) && !strcmp(token, "я"), "discard overflow, exact fit");
-    check(next_token(cursor, token, 1) && token[0] == 0, "only room for NUL");
-    check(next_token(cursor, nullptr, 0), "skip without writing");
-    check(next_token(cursor, token, 2) && !strcmp(token, "c") && !*cursor, "last word without delimiter");
-
+static void test_stemming() {
     expect_stem("кошка", "кошк");
     expect_stem("кошками", "кошк");
     expect_stem("машины", "машин");
@@ -73,5 +90,19 @@ int main() {
     expect_stem("web2sites", "web2sites");
     expect_stem("переводwords", "переводwords");
     expect_stem("", "");
-    return failures != 0;
+}
+
+int main(int argc, char **argv) {
+    if (argc == 1) {
+        test_tokenization();
+        test_stemming();
+    } else if (argc == 2 && !strcmp(argv[1], "tokenization")) {
+        test_tokenization();
+    } else if (argc == 2 && !strcmp(argv[1], "stemming")) {
+        test_stemming();
+    } else {
+        fprintf(stderr, "Usage: %s [tokenization|stemming]\n", argv[0]);
+        return 2;
+    }
+    return 0;
 }
