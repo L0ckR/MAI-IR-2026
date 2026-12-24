@@ -78,19 +78,24 @@
 {{02.task}}
 {{02.method}}
 <h2>Хранение состояния обхода</h2>
-<p>У таблиц очереди и страниц общий ключ URL. Поле <code>due</code> задаёт ближайшее время повторного обращения. Перед запросом робот выбирает доступный адрес с минимальным сроком проверки и допустимой глубиной.</p>
+<p>В каждой таблице URL уникален. Поле <code>due</code> задаёт срок проверки. При равных сроках робот выбирает меньшую глубину, затем меньший номер записи.</p>
 <pre>CREATE TABLE IF NOT EXISTS queue (
-    url TEXT PRIMARY KEY, depth INTEGER NOT NULL,
-    due REAL DEFAULT 0, etag TEXT, modified TEXT);
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    url TEXT NOT NULL UNIQUE, depth INTEGER NOT NULL,
+    due DOUBLE PRECISION NOT NULL DEFAULT 0,
+    etag TEXT, modified TEXT);
 CREATE TABLE IF NOT EXISTS pages (
-    url TEXT PRIMARY KEY, source TEXT,
-    fetched_at INTEGER, html BLOB,
-    digest BLOB, title TEXT, body TEXT);</pre>
-<p>Такой порядок позволяет оставить в очереди ссылки, для которых страницу ещё не удалось получить. При экспорте из группы записей с одинаковой контрольной суммой сохраняется одна.</p>
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    url TEXT NOT NULL UNIQUE, source TEXT NOT NULL,
+    fetched_at BIGINT NOT NULL, html BYTEA NOT NULL,
+    digest BYTEA NOT NULL, title TEXT NOT NULL, body TEXT NOT NULL);</pre>
+<p>При выгрузке из группы страниц с одинаковым хешем HTML робот берёт запись с наименьшим номером.</p>
 <div class="next">
 <h2>Журнал обхода PLOS Medicine</h2>
-<p>Для проверки заданы три адреса статей [5]. Параметр <code>max_depth</code> равен нулю, поэтому робот обработал только стартовые страницы. Суточный интервал между проверками одной страницы отделён от паузы между запросами к сайту.</p>
-<pre>logic:
+<p>Робот обходит три статьи [5]. База хранится в каталоге pgdata рядом с YAML. Повторный обход возможен через сутки.</p>
+<pre>db:
+  local_dir: pgdata
+logic:
   delay: 30
   refresh_seconds: 86400
   max_depth: 0
@@ -264,6 +269,9 @@ w₃ = w₆ = 1 + ln (7 / 4) ≈ 1,560.</p>
 {{17.title}}
 {{17.task}}
 {{17.method}}
+<p>Первая проверка сравнивает очередной токен с образцом. Вторая сопоставляет результат стемминга с ожидаемой основой слова.</p>
+<pre>assert(found &amp;&amp; strcmp(token, expected) == 0);
+assert(strcmp(word, expected) == 0);</pre>
 <h2>Проверка устойчивости к ошибкам</h2>
 <p>Один процесс получает подряд 11 некорректных запросов и один корректный. Среди ошибочных строк есть пустая строка, выражение с незакрытой скобкой, запрос без правой части операции и строка длиной 4 097 байт при пределе 4 096.</p>
 <pre>results = run("search", self.packed,
@@ -275,7 +283,7 @@ self.assertIn("OK\t3\t", results)</pre>
 {{17.test}}
 {{17.results}}
 <h2>Границы проверки</h2>
-<p>Для обновления страниц сервер запускается на локальном адресе. Тест меняет тело ответа и проверяет, что база содержит новую версию. Повторный ответ со статусом 304 должен сохранить последнюю загруженную страницу. Оба случая воспроизводятся без обращения к внешнему сайту.</p>
+<p>При перезапуске PostgreSQL робот продолжил обход со второй страницы. В другом тесте ограничение CHECK вызвало ошибку при записи срока обхода. После отката в базе остался исходный адрес, а страница и найденная ссылка в неё не попали.</p>
 <p>В проверке индекса сравниваются сжатая и несжатая версии. Такое сравнение само по себе пропустит общую ошибку построения. Поэтому на том же наборе отдельно заданы ожидаемые номера документов и частоты слов.</p>
 {{17.end}}
 </div></section>
@@ -304,29 +312,35 @@ self.assertIn("OK\t3\t", results)</pre>
 <section id="run" class="spacious">
 <h1>Приложение Б. Воспроизведение эксперимента</h1>
 <h2>Подготовка окружения</h2>
-<p>Команды выполняются в Linux или WSL из корня репозитория [2]. Нужны компилятор C++17, CMake 3.16 или новее и Python 3.11 или новее. Тесты используют малый набор документов и локальный HTTP-сервер.</p>
+<p>Команды выполняются из корня проекта [2] в Linux или WSL. Нужны компилятор C++17, CMake от 3.16, Python от 3.11 и утилиты PostgreSQL <code>initdb</code> и <code>pg_ctl</code>. Тесты запускаются от обычного пользователя.</p>
 <pre>python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -r requirements.txt
 ./check.sh</pre>
+<h2>Отдельный запуск ЛР 2–4</h2>
+<pre>mkdir -p data/crawler
+cp -n results/crawler/plos.yaml data/crawler/plos.yaml
+python3 scripts/crawler.py data/crawler/plos.yaml
+build/text_test tokenization
+build/text_test stemming</pre>
 <h2>Построение индекса</h2>
-<p>Сценарий подготовки корпуса скачивает четыре архива, проверяет их контрольные суммы и формирует файл <code>data/corpus.tsv</code>. Если он уже подготовлен, можно сразу запустить измерения. Для полного эксперимента рекомендуется оставить не менее 9 ГБ свободного места.</p>
+<p>Если файл <code>data/corpus.tsv</code> уже есть, пропустите загрузку четырёх архивов peS2o и проверку их хешей на первом шаге. Для полного прогона потребуется около 9 ГБ на диске.</p>
 <pre>python3 scripts/corpus.py
 ./benchmark.sh</pre>
 <h2>Поиск</h2>
-<p>Первая команда запускает ранжированный поиск, вторая требует совпадения обоих слов. Последняя запускает веб-форму. После её запуска интерфейс доступен по адресу <code>http://127.0.0.1:8765/</code>.</p>
+<p>Первые две команды запускают поиск по TF-IDF и булев поиск. Третья открывает доступ к форме по адресу <code>http://127.0.0.1:8765/</code>.</p>
 <pre>echo 'insulin pumps' | build/ir search data/index.bin --limit 5
 echo 'insulin pumps' | build/ir search data/index.bin --boolean
 python3 scripts/web.py data/index.bin</pre>
 <h2>Протоколы</h2>
-<p>В каталоге <code>results</code> файл <code>build.txt</code> содержит статистику построения. В <code>queries.json</code> сохранены медианы времени поиска и первые результаты, в <code>quality.tsv</code> приведены метрики. Разметка хранится в <code>tests/relevance.json</code> и привязана к порядку статей.</p>
+<p>Каталог <code>results</code> содержит журналы сборки и тестов, время поиска и метрики качества. Файл <code>tests/relevance.json</code> задаёт разметку по номерам статей.</p>
 </section>
 
 <section id="sources" class="spacious">
 <h1>Список использованных источников</h1>
 <ol>
 <li>Московский авиационный институт. <a href="https://github.com/toshunster/MAI-IR">Информационный поиск</a>. Материалы курса и задания к лабораторным работам. В открытом описании курса указан осенний семестр 2025 года.</li>
-<li>Ибрагимов Д. М. <a href="https://github.com/L0ckR/MAI-IR-2026">Поисковая система по медицинским статьям</a>. Исходные тексты, тесты и результаты измерений. Версия эксперимента <a href="https://github.com/L0ckR/MAI-IR-2026/tree/061461487eacf0eabbf8d5fcf1e660e8130ea314">0614614</a>.</li>
+<li>Ибрагимов Д. М. <a href="https://github.com/L0ckR/MAI-IR-2026">Поисковая система по медицинским статьям</a>. Исходные тексты, тесты и результаты измерений. Версия эксперимента <a href="https://github.com/L0ckR/MAI-IR-2026/tree/3ad9e374f17c4d453f86c6dcfb88037d21886fed">3ad9e37</a>.</li>
 <li>Common Pile. <a href="https://huggingface.co/datasets/common-pile/peS2o/tree/2caeba1585aaafa3c965410d80af85b09ed11cd9/v0/documents">peS2o, научные публикации открытого доступа</a>. Файлы с номерами от 0000 до 0003. Версия набора зафиксирована в программе подготовки корпуса.</li>
 <li>National Library of Medicine. <a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a>. Для проверки поиска использованы <a href="https://pubmed.ncbi.nlm.nih.gov/24558357/">публикация с идентификатором 24558357</a> и интерфейс <a href="https://www.ncbi.nlm.nih.gov/books/NBK25499/#chapter4.ESearch">NCBI ESearch</a>. Дата запросов 18.12.2026.</li>
 <li>Public Library of Science. <a href="https://journals.plos.org/plosmedicine/">PLOS Medicine</a>. Материалы для контрольного обхода о <a href="https://doi.org/10.1371/journal.pmed.1000278">дисгликемии</a>, <a href="https://doi.org/10.1371/journal.pmed.1002026">сердечно-сосудистых заболеваниях</a> и <a href="https://doi.org/10.1371/journal.pmed.1004135">осложнениях диабета</a>.</li>
