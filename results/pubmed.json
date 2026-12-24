@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-12-18T19:14:00.849675+00:00",
+  "results": {
+    "10.1371/journal.pone.0084167[doi]": {
+      "count": "1",
+      "retmax": "1",
+      "retstart": "0",
+      "idlist": [
+        "24558357"
+      ],
+      "translationset": [],
+      "querytranslation": "\"10 1371 journal pone 0084167\"[Publisher ID]"
+    },
+    "quadriceps impairment COPD": {
+      "count": "99",
+      "retmax": "4",
+      "retstart": "0",
+      "idlist": [
+        "43120505",
+        "43098350",
+        "42998781",
+        "42859794"
+      ],
+      "translationset": [
+        {
+          "from": "quadriceps",
+          "to": "\"quadricep\"[All Fields] OR \"quadriceps muscle\"[MeSH Terms] OR (\"quadriceps\"[All Fields] AND \"muscle\"[All Fields]) OR \"quadriceps muscle\"[All Fields] OR \"quadriceps\"[All Fields]"
+        },
+        {
+          "from": "impairment",
+          "to": "\"impair\"[All Fields] OR \"impaired\"[All Fields] OR \"impairement\"[All Fields] OR \"impairements\"[All Fields] OR \"impairing\"[All Fields] OR \"impairment\"[All Fields] OR \"impairments\"[All Fields] OR \"impairs\"[All Fields]"
+        },
+        {
+          "from": "COPD",
+          "to": "\"pulmonary disease, chronic obstructive\"[MeSH Terms] OR (\"pulmonary\"[All Fields] AND \"disease\"[All Fields] AND \"chronic\"[All Fields] AND \"obstructive\"[All Fields]) OR \"chronic obstructive pulmonary disease\"[All Fields] OR \"copd\"[All Fields]"
+        }
+      ],
+      "querytranslation": "(\"quadricep\"[All Fields] OR \"quadriceps muscle\"[MeSH Terms] OR (\"quadriceps\"[All Fields] AND \"muscle\"[All Fields]) OR \"quadriceps muscle\"[All Fields] OR \"quadriceps\"[All Fields]) AND (\"impair\"[All Fields] OR \"impaired\"[All Fields] OR \"impairement\"[All Fields] OR \"impairements\"[All Fields] OR \"impairing\"[All Fields] OR \"impairment\"[All Fields] OR \"impairments\"[All Fields] OR \"impairs\"[All Fields]) AND (\"pulmonary disease, chronic obstructive\"[MeSH Terms] OR (\"pulmonary\"[All Fields] AND \"disease\"[All Fields] AND \"chronic\"[All Fields] AND \"obstructive\"[All Fields]) OR \"chronic obstructive pulmonary disease\"[All Fields] OR \"copd\"[All Fields])"
+    },
+    "\"quadriceps impairment COPD\"[Title]": {
+      "count": "0",
+      "retmax": "0",
+      "retstart": "0",
+      "idlist": [],
+      "translationset": [],
+      "querytranslation": "\"quadriceps impairment COPD\"[Title]",
+      "warninglist": {
+        "phrasesignored": [],
+        "quotedphrasesnotfound": [
+          "\"quadriceps impairment COPD\"[Title]"
+        ],
+        "outputmessages": [
+          "No items found."
+        ]
+      }
+    },
+    "macular degeneration vessel density": {
+      "count": "509",
+      "retmax": "4",
+      "retstart": "0",
+      "idlist": [
+        "43156215",
+        "43057548",
+        "43051611",
+        "43048476"
+      ],
+      "translationset": [
+        {
+          "from": "macular degeneration",
+          "to": "\"macular degeneration\"[MeSH Terms] OR (\"macular\"[All Fields] AND \"degeneration\"[All Fields]) OR \"macular degeneration\"[All Fields]"
+        },
+        {
+          "from": "vessel",
+          "to": "\"blood vessels\"[MeSH Terms] OR (\"blood\"[All Fields] AND \"vessels\"[All Fields]) OR \"blood vessels\"[All Fields] OR \"vessel\"[All Fields] OR \"vessels\"[All Fields] OR \"vessel's\"[All Fields] OR \"vesselness\"[All Fields]"
+        },
+        {
+          "from": "density",
+          "to": "\"densities\"[All Fields] OR \"density\"[All Fields]"
+        }
+      ],
+      "querytranslation": "(\"macular degeneration\"[MeSH Terms] OR (\"macular\"[All Fields] AND \"degeneration\"[All Fields]) OR \"macular degeneration\"[All Fields]) AND (\"blood vessels\"[MeSH Terms] OR (\"blood\"[All Fields] AND \"vessels\"[All Fields]) OR \"blood vessels\"[All Fields] OR \"vessel\"[All Fields] OR \"vessels\"[All Fields] OR \"vessel s\"[All Fields] OR \"vesselness\"[All Fields]) AND (\"densities\"[All Fields] OR \"density\"[All Fields])"
+    },
+    "\"macular degeneration\" AND \"vessel density\"": {
+      "count": "161",
+      "retmax": "4",
+      "retstart": "0",
+      "idlist": [
+        "43156215",
+        "43048476",
+        "42961700",
+        "42891122"
+      ],
+      "translationset": [],
+      "querytranslation": "\"macular degeneration\"[All Fields] AND \"vessel density\"[All Fields]"
+    }
+  }
+}

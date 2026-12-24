@@ -1,0 +1,99 @@
+{
+  "revision": "2caeba1585aaafa3c965410d80af85b09ed11cd9",
+  "sha256": "36eb8607957dcf4c6890372a6813a5ba61bce1a560fea8e66241851370753862",
+  "archive_bytes": 1949990227,
+  "total": {
+    "documents": 63084,
+    "raw_bytes": 1859166859,
+    "text_bytes": 1809272649,
+    "words": 271786616,
+    "tsv_bytes": 1820828766
+  },
+  "sources": {
+    "www.mdpi.com": {
+      "documents": 10129,
+      "raw_bytes": 358105714,
+      "text_bytes": 350050305,
+      "words": 52273106,
+      "tsv_bytes": 351768426
+    },
+    "doi.org": {
+      "documents": 7663,
+      "raw_bytes": 223109387,
+      "text_bytes": 217274778,
+      "words": 32640401,
+      "tsv_bytes": 218462968
+    },
+    "www.frontiersin.org": {
+      "documents": 4851,
+      "raw_bytes": 159743698,
+      "text_bytes": 155859670,
+      "words": 23172018,
+      "tsv_bytes": 156763834
+    },
+    "journals.plos.org": {
+      "documents": 4500,
+      "raw_bytes": 134677458,
+      "text_bytes": 131000889,
+      "words": 19827792,
+      "tsv_bytes": 131964774
+    },
+    "www.nature.com": {
+      "documents": 2890,
+      "raw_bytes": 87548459,
+      "text_bytes": 85354111,
+      "words": 12919953,
+      "tsv_bytes": 85836080
+    },
+    "downloads.hindawi.com": {
+      "documents": 2843,
+      "raw_bytes": 69284652,
+      "text_bytes": 67093147,
+      "words": 10115578,
+      "tsv_bytes": 67587285
+    },
+    "link.springer.com": {
+      "documents": 2691,
+      "raw_bytes": 77770002,
+      "text_bytes": 75627206,
+      "words": 11360500,
+      "tsv_bytes": 76129174
+    },
+    "onlinelibrary.wiley.com": {
+      "documents": 1492,
+      "raw_bytes": 42563030,
+      "text_bytes": 41386605,
+      "words": 6213689,
+      "tsv_bytes": 41657771
+    },
+    "www.researchsquare.com": {
+      "documents": 1113,
+      "raw_bytes": 26299101,
+      "text_bytes": 25427599,
+      "words": 3856092,
+      "tsv_bytes": 25636481
+    },
+    "www.scielo.br": {
+      "documents": 930,
+      "raw_bytes": 20834310,
+      "text_bytes": 20120092,
+      "words": 3042989,
+      "tsv_bytes": 20283311
+    },
+    "www.jbc.org": {
+      "documents": 740,
+      "raw_bytes": 26756827,
+      "text_bytes": 26196225,
+      "words": 3964487,
+      "tsv_bytes": 26321806
+    },
+    "bmcpublichealth.biomedcentral.com": {
+      "documents": 553,
+      "raw_bytes": 16500525,
+      "text_bytes": 16044409,
+      "words": 2432842,
+      "tsv_bytes": 16157134
+    }
+  },
+  "domain_count": 2019
+}

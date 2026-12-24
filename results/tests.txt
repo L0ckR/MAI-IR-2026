@@ -1,0 +1,119 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lockr/projects/MAI-IR-2026/build
+[ 41%] Built target ir
+[ 66%] Built target text_test
+[100%] Built target index_test
+Internal ctest changing into directory: /home/lockr/projects/MAI-IR-2026/build
+UpdateCTestConfiguration  from :/home/lockr/projects/MAI-IR-2026/build/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/lockr/projects/MAI-IR-2026/build/DartConfiguration.tcl
+Test project /home/lockr/projects/MAI-IR-2026/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: text
+
+1: Test command: /home/lockr/projects/MAI-IR-2026/build/text_test
+1: Working Directory: /home/lockr/projects/MAI-IR-2026/build
+1: Test timeout computed to be: 10000000
+1: [OK] еж
+1: [OK] елка
+1: [OK] ая
+1: [OK] 5g
+1: [OK] wi
+1: [OK] fi
+1: [OK] don
+1: [OK] t
+1: [OK] я123a
+1: [OK] end of input
+1: [OK] skip invalid UTF-8 and emoji
+1: [OK] truncate at a full UTF-8 character
+1: [OK] discard overflow, exact fit
+1: [OK] only room for NUL
+1: [OK] skip without writing
+1: [OK] last word without delimiter
+1: [OK] stem(кошка) = кошк
+1: [OK] stem(кошками) = кошк
+1: [OK] stem(машины) = машин
+1: [OK] stem(машинами) = машин
+1: [OK] stem(поиска) = поиск
+1: [OK] stem(поиском) = поиск
+1: [OK] stem(поисковыми) = поисков
+1: [OK] stem(институт) = институт
+1: [OK] stem(самолеты) = самолет
+1: [OK] stem(самолет) = самолет
+1: [OK] stem(статья) = стать
+1: [OK] stem(статьями) = стать
+1: [OK] stem(учиться) = уч
+1: [OK] stem(в) = в
+1: [OK] stem(маи2026) = маи2026
+1: [OK] stem(networks) = network
+1: [OK] stem(network) = network
+1: [OK] stem(galaxies) = galaxi
+1: [OK] stem(galaxy) = galaxi
+1: [OK] stem(particles) = particle
+1: [OK] stem(particle) = particle
+1: [OK] stem(studies) = studi
+1: [OK] stem(study) = studi
+1: [OK] stem(runs) = run
+1: [OK] stem(running) = run
+1: [OK] stem(searching) = search
+1: [OK] stem(searches) = search
+1: [OK] stem(making) = make
+1: [OK] stem(analysis) = analysis
+1: [OK] stem(class) = class
+1: [OK] stem(123) = 123
+1: [OK] stem(web2sites) = web2sites
+1: [OK] stem(переводwords) = переводwords
+1: [OK] stem() =
+1/2 Test #1: text .............................   Passed    0.00 sec
+test 2
+    Start 2: index
+
+2: Test command: /home/lockr/projects/MAI-IR-2026/build/index_test
+2: Working Directory: /home/lockr/projects/MAI-IR-2026/build
+2: Test timeout computed to be: 10000000
+2: OK LEB128 boundaries
+2: OK LEB128 round trip
+2: OK little endian
+2: OK heap sort with ties
+2: OK hash collisions and resize
+2/2 Test #2: index ............................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.01 sec
+test_boolean (test_cli.SearchTest.test_boolean) ... ok
+test_compression (test_cli.SearchTest.test_compression) ... ok
+test_corrupt_files_and_bad_tsv (test_cli.SearchTest.test_corrupt_files_and_bad_tsv) ... ok
+test_frequencies (test_cli.SearchTest.test_frequencies) ... ok
+test_index_and_query_normalization (test_cli.SearchTest.test_index_and_query_normalization) ... ok
+test_prevent_overwriting_input (test_cli.SearchTest.test_prevent_overwriting_input) ... ok
+test_skipping_and_limiting (test_cli.SearchTest.test_skipping_and_limiting) ... ok
+test_soft_rank_and_strict_filters (test_cli.SearchTest.test_soft_rank_and_strict_filters) ... ok
+test_syntax_errors_do_not_stop_the_stream (test_cli.SearchTest.test_syntax_errors_do_not_stop_the_stream) ... ok
+test_duplicates_and_sizes (test_corpus.CorpusTest.test_duplicates_and_sizes) ... Reading /tmp/tmp65q2al5q/docs.gz
+2 documents selected
+ok
+test_rejects_bad_metadata (test_corpus.CorpusTest.test_rejects_bad_metadata) ... ok
+test_rejects_corrupted_archive (test_corpus.CorpusTest.test_rejects_corrupted_archive) ... ok
+test_title_and_word_boundary (test_corpus.CorpusTest.test_title_and_word_boundary) ... ok
+test_conditional_refresh (test_crawler.CrawlerTest.test_conditional_refresh) ... ok
+test_hash_without_validators_and_delay (test_crawler.CrawlerTest.test_hash_without_validators_and_delay) ... ok
+test_normalization (test_crawler.CrawlerTest.test_normalization) ... ok
+test_resume_depth_robots_redirect_dedup_and_export (test_crawler.CrawlerTest.test_resume_depth_robots_redirect_dedup_and_export) ... ok
+test_robots_failure_preserves_pending_page (test_crawler.CrawlerTest.test_robots_failure_preserves_pending_page) ... ok
+test_seed_list_and_origin (test_crawler.CrawlerTest.test_seed_list_and_origin) ... ok
+test_form_and_empty_results (test_web.WebTest.test_form_and_empty_results) ... ok
+test_modes_and_concurrent_queries (test_web.WebTest.test_modes_and_concurrent_queries) ... ok
+test_pagination_and_escaping (test_web.WebTest.test_pagination_and_escaping) ... ok
+test_rejected_input_does_not_break_next_query (test_web.WebTest.test_rejected_input_does_not_break_next_query) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 3.122s
+
+OK

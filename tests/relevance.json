@@ -1,0 +1,10 @@
+{
+  "insulin pumps": [27143, 49342],
+  "asthma children": [15287, 58287],
+  "breast cancer screening": [7265, 30439, 47376],
+  "kidney transplants": [4582, 7453, 14989, 36005],
+  "multiple sclerosis": [18148, 30155, 39805, 54753, 55740],
+  "diabetes retinopathy": [15905, 41247, 43013],
+  "malaria vaccines": [220, 3690, 29350, 29676, 39907, 53509],
+  "hip fractures": [17372, 26986, 62358]
+}

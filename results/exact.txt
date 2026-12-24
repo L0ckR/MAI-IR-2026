@@ -1,0 +1,3 @@
+documents=63084 bytes=1816484742 body_bytes=1809272649 tokens=284922756 avg_length=5.192408 read_s=25.551443
+terms=918670 avg_term=8.294716 pairs=65587508
+vb_doc_bytes=138579960 vb_pos_bytes=427957385 vb_write_s=2.188464

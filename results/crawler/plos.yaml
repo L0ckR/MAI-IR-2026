@@ -1,0 +1,14 @@
+db:
+  path: plos.sqlite
+source:
+  name: PLOS Medicine
+  seed:
+    - https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1000278
+    - https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1002026
+    - https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1004135
+logic:
+  delay: 30
+  refresh_seconds: 86400
+  max_depth: 0
+  max_pages: 3
+export: plos.tsv

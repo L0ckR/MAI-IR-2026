@@ -1,0 +1,1745 @@
+{
+  "sizes": {
+    "plain": 1653746747,
+    "index": 585584621,
+    "exact": 605452216
+  },
+  "runs": {
+    "rank": {
+      "insulin pumps": {
+        "count": 9089,
+        "docs": [
+          [
+            "49342",
+            "40.631279300",
+            "Are Physicians in Saudi Arabia Ready for Patients with an Insulin Pump? An Examination of Physician Knowledge and Attitude",
+            "https://www.mdpi.com/1660-4601/17/24/9394/pdf"
+          ],
+          [
+            "62188",
+            "36.818059144",
+            "A Model-Based Approach to Support Validation of Medical Cyber-Physical Systems",
+            "https://www.mdpi.com/1424-8220/15/11/27625/pdf"
+          ],
+          [
+            "27143",
+            "36.766803154",
+            "Insulin Pump Therapy in Type 1 Diabetes-Merging Technology with Diabetes Care",
+            "http://thescipub.com/pdf/10.3844/amjsp.2012.93.99"
+          ],
+          [
+            "33598",
+            "33.845392977",
+            "Virtual therapy using Type 1 Diabetes Direct Simulator",
+            "https://iopscience.iop.org/article/10.1088/1742-6596/1736/1/012031/pdf"
+          ],
+          [
+            "22062",
+            "32.996736894",
+            "The Pancreatic β-Cell: The Perfect Redox System",
+            "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912581"
+          ]
+        ],
+        "median_us": 1076
+      },
+      "asthma children": {
+        "count": 14637,
+        "docs": [
+          [
+            "15287",
+            "41.958612516",
+            "A Comprehensive Look at the Development of Asthma in Children",
+            "https://www.mdpi.com/2227-9067/11/5/581/pdf?version=1715418377"
+          ],
+          [
+            "42112",
+            "40.347893687",
+            "Impact of Air Pollution on Asthma Outcomes",
+            "https://www.mdpi.com/1660-4601/17/17/6212/pdf"
+          ],
+          [
+            "53575",
+            "40.331866349",
+            "The Benefits and Challenges of Managing Asthma in Hispanic Families in South Texas: A Mixed-Methods Study.",
+            "https://www.frontiersin.org/articles/10.3389/fpubh.2017.00150/pdf"
+          ],
+          [
+            "28821",
+            "39.138144179",
+            "Multi-Omics Profiling Approach to Asthma: An Evolving Paradigm",
+            "https://www.mdpi.com/2075-4426/12/1/66/pdf"
+          ],
+          [
+            "58287",
+            "38.554461886",
+            "Randomized trial of a portable HEPA air cleaner intervention to reduce asthma morbidity among Latino children in an agricultural community",
+            "https://ehjournal.biomedcentral.com/track/pdf/10.1186/s12940-021-00816-w"
+          ]
+        ],
+        "median_us": 1544
+      },
+      "breast cancer screening": {
+        "count": 34458,
+        "docs": [
+          [
+            "46524",
+            "43.955493343",
+            "Invasive breast cancer and breast cancer death after non-screen detected ductal carcinoma in situ from 1990 to 2018 in England: population based cohort study",
+            "https://www.bmj.com/content/bmj/384/bmj-2023-075498.full.pdf"
+          ],
+          [
+            "47376",
+            "43.727553132",
+            "Effect of mammography screening on stage at breast cancer diagnosis: results from the Korea National Cancer Screening Program",
+            "https://www.nature.com/articles/s41598-018-27152-3.pdf"
+          ],
+          [
+            "22056",
+            "42.327573150",
+            "Cancer Surveillance in Healthy Carriers of Germline Pathogenic Variants in BRCA1/2: A Review of Secondary Prevention Guidelines",
+            "https://downloads.hindawi.com/journals/jo/2020/9873954.pdf"
+          ],
+          [
+            "7265",
+            "41.853640087",
+            "The Influence of Sociodemographic Factors on Women’s Breast Cancer Screening in Accra, Ghana",
+            "http://journals.iupui.edu/index.php/advancesinsocialwork/article/download/23663/23521"
+          ],
+          [
+            "30439",
+            "40.813899381",
+            "Addressing Misinformation About the Canadian Breast Screening Guidelines",
+            "https://doi.org/10.1177/08465371221120798"
+          ]
+        ],
+        "median_us": 4225
+      },
+      "kidney transplants": {
+        "count": 11377,
+        "docs": [
+          [
+            "10741",
+            "40.430721725",
+            "The organization of the human organ trade: a comparative crime script analysis",
+            "https://link.springer.com/content/pdf/10.1007/s10611-022-10068-5.pdf"
+          ],
+          [
+            "4582",
+            "36.758248919",
+            "Characteristics of Kidney Recipients of High Kidney Donor Profile Index Kidneys as Identified by Machine Learning Consensus Clustering",
+            "https://www.mdpi.com/2075-4426/12/12/1992/pdf?version=1669904788"
+          ],
+          [
+            "62848",
+            "35.263391672",
+            "The Morality of Kidney Sales: When Caring for the Seller’s Dignity Has Moral Costs",
+            "https://link.springer.com/content/pdf/10.1007/s11673-023-10231-0.pdf"
+          ],
+          [
+            "14989",
+            "34.437961189",
+            "Age and the Associations of Living Donor and Expanded Criteria Donor Kidney With Kidney Transplant Outcomes",
+            "https://escholarship.org/content/qt22f0z9nt/qt22f0z9nt.pdf?t=pzvqig"
+          ],
+          [
+            "7453",
+            "34.404092600",
+            "Introduction of the Grayscale Median for Ultrasound Tissue Characterization of the Transplanted Kidney",
+            "https://www.mdpi.com/2075-4418/11/3/390/pdf"
+          ]
+        ],
+        "median_us": 1255
+      },
+      "multiple sclerosis": {
+        "count": 36622,
+        "docs": [
+          [
+            "30155",
+            "32.636956827",
+            "Erythrocyte microRNAs show biomarker potential and implicate multiple sclerosis susceptibility genes",
+            "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ctm2.22"
+          ],
+          [
+            "39805",
+            "31.770625612",
+            "A potential protective role of the nuclear receptor-related factor 1 (Nurr1) in multiple sclerosis motor cortex: a neuropathological study",
+            "https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcad072/49551751/fcad072.pdf"
+          ],
+          [
+            "54753",
+            "30.542831259",
+            "Imaging Surrogates of Disease Activity in Neuromyelitis Optica Allow Distinction from Multiple Sclerosis",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0137715&type=printable"
+          ],
+          [
+            "18148",
+            "29.211497369",
+            "Cytokine Profile in Patients with Multiple Sclerosis Following Exercise: A Systematic Review of Randomized Clinical Trials",
+            "https://www.mdpi.com/1660-4601/19/13/8151/pdf?version=1656985942"
+          ],
+          [
+            "55740",
+            "27.050481448",
+            "Association between vitamin D deficiency and multiple sclerosis- MRI significance: A scoping review",
+            "https://doi.org/10.1016/j.heliyon.2023.e15754"
+          ]
+        ],
+        "median_us": 4109
+      },
+      "diabetes retinopathy": {
+        "count": 13158,
+        "docs": [
+          [
+            "15905",
+            "39.007267545",
+            "Pathophysiology of Diabetic Retinopathy",
+            "http://downloads.hindawi.com/archive/2013/343560.pdf"
+          ],
+          [
+            "43013",
+            "38.288200203",
+            "Vitamin D Deficiency Is Associated with the Presence and Severity of Diabetic Retinopathy in Type 2 Diabetes Mellitus",
+            "http://downloads.hindawi.com/journals/jdr/2015/374178.pdf"
+          ],
+          [
+            "43853",
+            "36.732629815",
+            "Retinal Inflammation, Oxidative Stress, and Vascular Impairment Is Ablated in Diabetic Mice Receiving XMD8-92 Treatment",
+            "https://www.frontiersin.org/articles/10.3389/fphar.2021.732630/pdf"
+          ],
+          [
+            "41247",
+            "36.718538117",
+            "Identification of Diabetic Retinopathy Genes through a Genome-Wide Association Study among Mexican-Americans from Starr County, Texas",
+            "https://downloads.hindawi.com/journals/joph/2010/861291.pdf"
+          ],
+          [
+            "617",
+            "35.906725509",
+            "SGLT2 Inhibitors, GLP-1 Agonists, and DPP-4 Inhibitors in Diabetes and Microvascular Complications: A Review",
+            "https://downloads.hindawi.com/journals/ije/2020/1762164.pdf"
+          ]
+        ],
+        "median_us": 1563
+      },
+      "malaria vaccines": {
+        "count": 5644,
+        "docs": [
+          [
+            "53509",
+            "48.653786433",
+            "Malaria Vaccines: From the Past towards the mRNA Vaccine Era",
+            "https://www.mdpi.com/2076-393X/11/9/1452/pdf?version=1693792266"
+          ],
+          [
+            "9431",
+            "46.337242084",
+            "The Effect of Previous Exposure to Malaria Infection and Clinical Malaria Episodes on the Immune Response to the Two-Dose Ad26.ZEBOV, MVA-BN-Filo Ebola Vaccine Regimen",
+            "https://www.mdpi.com/2076-393X/11/8/1317/pdf?version=1690959373"
+          ],
+          [
+            "39907",
+            "44.438542941",
+            "WHO policy development processes for a new vaccine: case study of malaria vaccines",
+            "https://malariajournal.biomedcentral.com/track/pdf/10.1186/1475-2875-9-182"
+          ],
+          [
+            "3690",
+            "42.370893720",
+            "Current challenges and proposed solutions to the effective implementation of the RTS, S/AS01 Malaria Vaccine Program in sub-Saharan Africa: A systematic review",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0209744&type=printable"
+          ],
+          [
+            "29676",
+            "40.592549813",
+            "Adoption of RTS, S malaria vaccine for children younger than 5 years in Rwanda: A budget impact analysis",
+            "https://doi.org/10.1016/j.rcsop.2021.100063"
+          ]
+        ],
+        "median_us": 788
+      },
+      "hip fractures": {
+        "count": 4822,
+        "docs": [
+          [
+            "33940",
+            "57.225877701",
+            "Osteoporosis in the European Union: medical management, epidemiology and economic burden",
+            "https://link.springer.com/content/pdf/10.1007/s11657-013-0136-1.pdf"
+          ],
+          [
+            "17372",
+            "47.943536203",
+            "Nutrition, Vitamin D, and Calcium in Elderly Patients before and after a Hip Fracture and Their Impact on the Musculoskeletal System: A Narrative Review",
+            "https://www.mdpi.com/2072-6643/16/11/1773/pdf?version=1717580678"
+          ],
+          [
+            "47853",
+            "46.483753619",
+            "After the initial fracture in postmenopausal women, where do subsequent fractures occur?",
+            "http://www.thelancet.com/article/S2589537021001061/pdf"
+          ],
+          [
+            "62358",
+            "46.154572739",
+            "Comparison of predictors of hip fracture and mortality after hip fracture in community-dwellers with and without Alzheimer’s disease – exposure-matched cohort study",
+            "https://doi.org/10.1186/s12877-016-0383-2"
+          ],
+          [
+            "13212",
+            "44.555986701",
+            "Incidence of Fractures Before and After Dialysis Initiation",
+            "https://asbmr.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbmr.4141"
+          ]
+        ],
+        "median_us": 609
+      },
+      "stroke && rehabilitation": {
+        "count": 818,
+        "docs": [
+          [
+            "62891",
+            "42.893326777",
+            "Using experience-based co-design to develop mobile/tablet applications to support a person-centred and empowering stroke rehabilitation",
+            "https://researchinvolvement.biomedcentral.com/counter/pdf/10.1186/s40900-023-00472-z"
+          ],
+          [
+            "39941",
+            "39.957782620",
+            "A Construction Method of Lower Limb Rehabilitation Robot with Remote Control System",
+            "https://www.mdpi.com/2076-3417/11/2/867/pdf"
+          ],
+          [
+            "37268",
+            "39.744246543",
+            "Rehabilitation of gait after stroke: a review towards a top-down approach",
+            "https://jneuroengrehab.biomedcentral.com/track/pdf/10.1186/1743-0003-8-66"
+          ],
+          [
+            "15874",
+            "39.235868721",
+            "Towards a better integrated stroke care: the development of integrated stroke care in the southern part of the Netherlands during the last 15 years (Special 10th Anniversary Edition paper).",
+            "http://www.ijic.org/articles/10.5334/ijic.744/galley/1556/download/"
+          ],
+          [
+            "25338",
+            "38.246924425",
+            "Enhancing Cardiovascular Health and Functional Recovery in Stroke Survivors: A Randomized Controlled Trial of Stroke-Specific and Cardiac Rehabilitation Protocols for Optimized Rehabilitation",
+            "https://www.mdpi.com/2077-0383/12/20/6589/pdf?version=1697618662"
+          ]
+        ],
+        "median_us": 303
+      },
+      "(asthma || allergy) !children": {
+        "count": 2601,
+        "docs": [
+          [
+            "27896",
+            "40.110773946",
+            "Combinations of self‐reported rhinitis, conjunctivitis, and asthma predicts IgE sensitization in more than 25,000 Danes",
+            "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/clt2.12013"
+          ],
+          [
+            "19791",
+            "37.623139392",
+            "Multiple manifestations of uncontrolled asthma increase the risk of severe COVID-19",
+            "https://doi.org/10.1016/j.rmed.2023.107308"
+          ],
+          [
+            "56924",
+            "36.982137991",
+            "Endogenous and exogenous sex steroid hormones in asthma and allergy in females: A systematic review and meta-analysis",
+            "http://www.jacionline.org/article/S0091674917330099/pdf"
+          ],
+          [
+            "36296",
+            "34.657838015",
+            "Exploring rare and low-frequency variants in the Saguenay–Lac-Saint-Jean population identified genes associated with asthma and allergy traits",
+            "https://www.nature.com/articles/s41431-018-0266-4.pdf"
+          ],
+          [
+            "1634",
+            "34.621355590",
+            "Fungal Allergen and Mold Allergy Diagnosis: Role and Relevance of Alternaria alternata Alt a 1 Protein Family",
+            "https://www.mdpi.com/2309-608X/8/3/277/pdf"
+          ]
+        ],
+        "median_us": 503
+      },
+      "the || and || of": {
+        "count": 63084,
+        "docs": [
+          [
+            "20740",
+            "25.764000673",
+            "The Effectiveness of a Care Transitions and Rapid Response Nurse Intervention at Reducing Readmissions and Emergency Department Use for High Risk Patients: A Mixed Methods Study",
+            "https://doi.org/10.4172/2167-1168.1000429"
+          ],
+          [
+            "34255",
+            "25.463655340",
+            "Proceedings of the 8th International Conference on Children's Health and the Environment",
+            "https://www.journalhealthpollution.org/doi/pdf/10.5696/2156-9614-6.12.S1"
+          ],
+          [
+            "22435",
+            "25.453707382",
+            "The characteristics, life circumstances and self-concept of 13 year olds with and without disabilities in Ireland: A secondary analysis of the Growing Up in Ireland (GUI) study",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0229599&type=printable"
+          ],
+          [
+            "60304",
+            "25.135953768",
+            "A Randomized, Single-Ascending-Dose, Ivermectin-Controlled, Double-Blind Study of Moxidectin in Onchocerca volvulus Infection",
+            "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0002953&type=printable"
+          ],
+          [
+            "1611",
+            "24.908678991",
+            "The New Unified Theory of ATP Synthesis/Hydrolysis and Muscle Contraction, Its Manifold Fundamental Consequences and Mechanistic Implications and Its Applications in Health and Disease",
+            "https://www.mdpi.com/1422-0067/9/9/1784/pdf"
+          ]
+        ],
+        "median_us": 7554
+      },
+      "quadriceps impairment COPD": {
+        "count": 11478,
+        "docs": [
+          [
+            "1",
+            "65.689259526",
+            "Factors Associated with Impairment of Quadriceps Muscle Function in Chinese Patients with Chronic Obstructive Pulmonary Disease",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0084167&type=printable"
+          ],
+          [
+            "60377",
+            "50.874979678",
+            "A prospective study on physical performance of Chinese chronic obstructive pulmonary disease males with type 2 diabetes",
+            "https://doi.org/10.1097/md.0000000000027126"
+          ],
+          [
+            "18996",
+            "47.814993968",
+            "Nutritional Status and Body Composition in Patients Suffering From Chronic Respiratory Diseases and Its Correlation With Pulmonary Rehabilitation",
+            "https://www.frontiersin.org/articles/10.3389/fresc.2021.725534/pdf"
+          ],
+          [
+            "20094",
+            "45.764029477",
+            "Muscle-Bone Crosstalk in Chronic Obstructive Pulmonary Disease",
+            "https://www.frontiersin.org/articles/10.3389/fendo.2021.724911/pdf"
+          ],
+          [
+            "15302",
+            "40.098206706",
+            "Roles of Omega-3 Polyunsaturated Fatty Acids in Managing Cognitive Impairment in Chronic Obstructive Pulmonary Disease: A Review",
+            "https://www.mdpi.com/2072-6643/15/20/4363/pdf?version=1697204675"
+          ]
+        ],
+        "median_us": 1321
+      }
+    },
+    "raw": {
+      "insulin pumps": {
+        "count": 9089,
+        "docs": [
+          [
+            "49342",
+            "40.631279300",
+            "Are Physicians in Saudi Arabia Ready for Patients with an Insulin Pump? An Examination of Physician Knowledge and Attitude",
+            "https://www.mdpi.com/1660-4601/17/24/9394/pdf"
+          ],
+          [
+            "62188",
+            "36.818059144",
+            "A Model-Based Approach to Support Validation of Medical Cyber-Physical Systems",
+            "https://www.mdpi.com/1424-8220/15/11/27625/pdf"
+          ],
+          [
+            "27143",
+            "36.766803154",
+            "Insulin Pump Therapy in Type 1 Diabetes-Merging Technology with Diabetes Care",
+            "http://thescipub.com/pdf/10.3844/amjsp.2012.93.99"
+          ],
+          [
+            "33598",
+            "33.845392977",
+            "Virtual therapy using Type 1 Diabetes Direct Simulator",
+            "https://iopscience.iop.org/article/10.1088/1742-6596/1736/1/012031/pdf"
+          ],
+          [
+            "22062",
+            "32.996736894",
+            "The Pancreatic β-Cell: The Perfect Redox System",
+            "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912581"
+          ]
+        ],
+        "median_us": 1122
+      },
+      "asthma children": {
+        "count": 14637,
+        "docs": [
+          [
+            "15287",
+            "41.958612516",
+            "A Comprehensive Look at the Development of Asthma in Children",
+            "https://www.mdpi.com/2227-9067/11/5/581/pdf?version=1715418377"
+          ],
+          [
+            "42112",
+            "40.347893687",
+            "Impact of Air Pollution on Asthma Outcomes",
+            "https://www.mdpi.com/1660-4601/17/17/6212/pdf"
+          ],
+          [
+            "53575",
+            "40.331866349",
+            "The Benefits and Challenges of Managing Asthma in Hispanic Families in South Texas: A Mixed-Methods Study.",
+            "https://www.frontiersin.org/articles/10.3389/fpubh.2017.00150/pdf"
+          ],
+          [
+            "28821",
+            "39.138144179",
+            "Multi-Omics Profiling Approach to Asthma: An Evolving Paradigm",
+            "https://www.mdpi.com/2075-4426/12/1/66/pdf"
+          ],
+          [
+            "58287",
+            "38.554461886",
+            "Randomized trial of a portable HEPA air cleaner intervention to reduce asthma morbidity among Latino children in an agricultural community",
+            "https://ehjournal.biomedcentral.com/track/pdf/10.1186/s12940-021-00816-w"
+          ]
+        ],
+        "median_us": 1734
+      },
+      "breast cancer screening": {
+        "count": 34458,
+        "docs": [
+          [
+            "46524",
+            "43.955493343",
+            "Invasive breast cancer and breast cancer death after non-screen detected ductal carcinoma in situ from 1990 to 2018 in England: population based cohort study",
+            "https://www.bmj.com/content/bmj/384/bmj-2023-075498.full.pdf"
+          ],
+          [
+            "47376",
+            "43.727553132",
+            "Effect of mammography screening on stage at breast cancer diagnosis: results from the Korea National Cancer Screening Program",
+            "https://www.nature.com/articles/s41598-018-27152-3.pdf"
+          ],
+          [
+            "22056",
+            "42.327573150",
+            "Cancer Surveillance in Healthy Carriers of Germline Pathogenic Variants in BRCA1/2: A Review of Secondary Prevention Guidelines",
+            "https://downloads.hindawi.com/journals/jo/2020/9873954.pdf"
+          ],
+          [
+            "7265",
+            "41.853640087",
+            "The Influence of Sociodemographic Factors on Women’s Breast Cancer Screening in Accra, Ghana",
+            "http://journals.iupui.edu/index.php/advancesinsocialwork/article/download/23663/23521"
+          ],
+          [
+            "30439",
+            "40.813899381",
+            "Addressing Misinformation About the Canadian Breast Screening Guidelines",
+            "https://doi.org/10.1177/08465371221120798"
+          ]
+        ],
+        "median_us": 4477
+      },
+      "kidney transplants": {
+        "count": 11377,
+        "docs": [
+          [
+            "10741",
+            "40.430721725",
+            "The organization of the human organ trade: a comparative crime script analysis",
+            "https://link.springer.com/content/pdf/10.1007/s10611-022-10068-5.pdf"
+          ],
+          [
+            "4582",
+            "36.758248919",
+            "Characteristics of Kidney Recipients of High Kidney Donor Profile Index Kidneys as Identified by Machine Learning Consensus Clustering",
+            "https://www.mdpi.com/2075-4426/12/12/1992/pdf?version=1669904788"
+          ],
+          [
+            "62848",
+            "35.263391672",
+            "The Morality of Kidney Sales: When Caring for the Seller’s Dignity Has Moral Costs",
+            "https://link.springer.com/content/pdf/10.1007/s11673-023-10231-0.pdf"
+          ],
+          [
+            "14989",
+            "34.437961189",
+            "Age and the Associations of Living Donor and Expanded Criteria Donor Kidney With Kidney Transplant Outcomes",
+            "https://escholarship.org/content/qt22f0z9nt/qt22f0z9nt.pdf?t=pzvqig"
+          ],
+          [
+            "7453",
+            "34.404092600",
+            "Introduction of the Grayscale Median for Ultrasound Tissue Characterization of the Transplanted Kidney",
+            "https://www.mdpi.com/2075-4418/11/3/390/pdf"
+          ]
+        ],
+        "median_us": 1372
+      },
+      "multiple sclerosis": {
+        "count": 36622,
+        "docs": [
+          [
+            "30155",
+            "32.636956827",
+            "Erythrocyte microRNAs show biomarker potential and implicate multiple sclerosis susceptibility genes",
+            "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ctm2.22"
+          ],
+          [
+            "39805",
+            "31.770625612",
+            "A potential protective role of the nuclear receptor-related factor 1 (Nurr1) in multiple sclerosis motor cortex: a neuropathological study",
+            "https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcad072/49551751/fcad072.pdf"
+          ],
+          [
+            "54753",
+            "30.542831259",
+            "Imaging Surrogates of Disease Activity in Neuromyelitis Optica Allow Distinction from Multiple Sclerosis",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0137715&type=printable"
+          ],
+          [
+            "18148",
+            "29.211497369",
+            "Cytokine Profile in Patients with Multiple Sclerosis Following Exercise: A Systematic Review of Randomized Clinical Trials",
+            "https://www.mdpi.com/1660-4601/19/13/8151/pdf?version=1656985942"
+          ],
+          [
+            "55740",
+            "27.050481448",
+            "Association between vitamin D deficiency and multiple sclerosis- MRI significance: A scoping review",
+            "https://doi.org/10.1016/j.heliyon.2023.e15754"
+          ]
+        ],
+        "median_us": 4272
+      },
+      "diabetes retinopathy": {
+        "count": 13158,
+        "docs": [
+          [
+            "15905",
+            "39.007267545",
+            "Pathophysiology of Diabetic Retinopathy",
+            "http://downloads.hindawi.com/archive/2013/343560.pdf"
+          ],
+          [
+            "43013",
+            "38.288200203",
+            "Vitamin D Deficiency Is Associated with the Presence and Severity of Diabetic Retinopathy in Type 2 Diabetes Mellitus",
+            "http://downloads.hindawi.com/journals/jdr/2015/374178.pdf"
+          ],
+          [
+            "43853",
+            "36.732629815",
+            "Retinal Inflammation, Oxidative Stress, and Vascular Impairment Is Ablated in Diabetic Mice Receiving XMD8-92 Treatment",
+            "https://www.frontiersin.org/articles/10.3389/fphar.2021.732630/pdf"
+          ],
+          [
+            "41247",
+            "36.718538117",
+            "Identification of Diabetic Retinopathy Genes through a Genome-Wide Association Study among Mexican-Americans from Starr County, Texas",
+            "https://downloads.hindawi.com/journals/joph/2010/861291.pdf"
+          ],
+          [
+            "617",
+            "35.906725509",
+            "SGLT2 Inhibitors, GLP-1 Agonists, and DPP-4 Inhibitors in Diabetes and Microvascular Complications: A Review",
+            "https://downloads.hindawi.com/journals/ije/2020/1762164.pdf"
+          ]
+        ],
+        "median_us": 1565
+      },
+      "malaria vaccines": {
+        "count": 5644,
+        "docs": [
+          [
+            "53509",
+            "48.653786433",
+            "Malaria Vaccines: From the Past towards the mRNA Vaccine Era",
+            "https://www.mdpi.com/2076-393X/11/9/1452/pdf?version=1693792266"
+          ],
+          [
+            "9431",
+            "46.337242084",
+            "The Effect of Previous Exposure to Malaria Infection and Clinical Malaria Episodes on the Immune Response to the Two-Dose Ad26.ZEBOV, MVA-BN-Filo Ebola Vaccine Regimen",
+            "https://www.mdpi.com/2076-393X/11/8/1317/pdf?version=1690959373"
+          ],
+          [
+            "39907",
+            "44.438542941",
+            "WHO policy development processes for a new vaccine: case study of malaria vaccines",
+            "https://malariajournal.biomedcentral.com/track/pdf/10.1186/1475-2875-9-182"
+          ],
+          [
+            "3690",
+            "42.370893720",
+            "Current challenges and proposed solutions to the effective implementation of the RTS, S/AS01 Malaria Vaccine Program in sub-Saharan Africa: A systematic review",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0209744&type=printable"
+          ],
+          [
+            "29676",
+            "40.592549813",
+            "Adoption of RTS, S malaria vaccine for children younger than 5 years in Rwanda: A budget impact analysis",
+            "https://doi.org/10.1016/j.rcsop.2021.100063"
+          ]
+        ],
+        "median_us": 751
+      },
+      "hip fractures": {
+        "count": 4822,
+        "docs": [
+          [
+            "33940",
+            "57.225877701",
+            "Osteoporosis in the European Union: medical management, epidemiology and economic burden",
+            "https://link.springer.com/content/pdf/10.1007/s11657-013-0136-1.pdf"
+          ],
+          [
+            "17372",
+            "47.943536203",
+            "Nutrition, Vitamin D, and Calcium in Elderly Patients before and after a Hip Fracture and Their Impact on the Musculoskeletal System: A Narrative Review",
+            "https://www.mdpi.com/2072-6643/16/11/1773/pdf?version=1717580678"
+          ],
+          [
+            "47853",
+            "46.483753619",
+            "After the initial fracture in postmenopausal women, where do subsequent fractures occur?",
+            "http://www.thelancet.com/article/S2589537021001061/pdf"
+          ],
+          [
+            "62358",
+            "46.154572739",
+            "Comparison of predictors of hip fracture and mortality after hip fracture in community-dwellers with and without Alzheimer’s disease – exposure-matched cohort study",
+            "https://doi.org/10.1186/s12877-016-0383-2"
+          ],
+          [
+            "13212",
+            "44.555986701",
+            "Incidence of Fractures Before and After Dialysis Initiation",
+            "https://asbmr.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbmr.4141"
+          ]
+        ],
+        "median_us": 730
+      },
+      "stroke && rehabilitation": {
+        "count": 818,
+        "docs": [
+          [
+            "62891",
+            "42.893326777",
+            "Using experience-based co-design to develop mobile/tablet applications to support a person-centred and empowering stroke rehabilitation",
+            "https://researchinvolvement.biomedcentral.com/counter/pdf/10.1186/s40900-023-00472-z"
+          ],
+          [
+            "39941",
+            "39.957782620",
+            "A Construction Method of Lower Limb Rehabilitation Robot with Remote Control System",
+            "https://www.mdpi.com/2076-3417/11/2/867/pdf"
+          ],
+          [
+            "37268",
+            "39.744246543",
+            "Rehabilitation of gait after stroke: a review towards a top-down approach",
+            "https://jneuroengrehab.biomedcentral.com/track/pdf/10.1186/1743-0003-8-66"
+          ],
+          [
+            "15874",
+            "39.235868721",
+            "Towards a better integrated stroke care: the development of integrated stroke care in the southern part of the Netherlands during the last 15 years (Special 10th Anniversary Edition paper).",
+            "http://www.ijic.org/articles/10.5334/ijic.744/galley/1556/download/"
+          ],
+          [
+            "25338",
+            "38.246924425",
+            "Enhancing Cardiovascular Health and Functional Recovery in Stroke Survivors: A Randomized Controlled Trial of Stroke-Specific and Cardiac Rehabilitation Protocols for Optimized Rehabilitation",
+            "https://www.mdpi.com/2077-0383/12/20/6589/pdf?version=1697618662"
+          ]
+        ],
+        "median_us": 390
+      },
+      "(asthma || allergy) !children": {
+        "count": 2601,
+        "docs": [
+          [
+            "27896",
+            "40.110773946",
+            "Combinations of self‐reported rhinitis, conjunctivitis, and asthma predicts IgE sensitization in more than 25,000 Danes",
+            "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/clt2.12013"
+          ],
+          [
+            "19791",
+            "37.623139392",
+            "Multiple manifestations of uncontrolled asthma increase the risk of severe COVID-19",
+            "https://doi.org/10.1016/j.rmed.2023.107308"
+          ],
+          [
+            "56924",
+            "36.982137991",
+            "Endogenous and exogenous sex steroid hormones in asthma and allergy in females: A systematic review and meta-analysis",
+            "http://www.jacionline.org/article/S0091674917330099/pdf"
+          ],
+          [
+            "36296",
+            "34.657838015",
+            "Exploring rare and low-frequency variants in the Saguenay–Lac-Saint-Jean population identified genes associated with asthma and allergy traits",
+            "https://www.nature.com/articles/s41431-018-0266-4.pdf"
+          ],
+          [
+            "1634",
+            "34.621355590",
+            "Fungal Allergen and Mold Allergy Diagnosis: Role and Relevance of Alternaria alternata Alt a 1 Protein Family",
+            "https://www.mdpi.com/2309-608X/8/3/277/pdf"
+          ]
+        ],
+        "median_us": 652
+      },
+      "the || and || of": {
+        "count": 63084,
+        "docs": [
+          [
+            "20740",
+            "25.764000673",
+            "The Effectiveness of a Care Transitions and Rapid Response Nurse Intervention at Reducing Readmissions and Emergency Department Use for High Risk Patients: A Mixed Methods Study",
+            "https://doi.org/10.4172/2167-1168.1000429"
+          ],
+          [
+            "34255",
+            "25.463655340",
+            "Proceedings of the 8th International Conference on Children's Health and the Environment",
+            "https://www.journalhealthpollution.org/doi/pdf/10.5696/2156-9614-6.12.S1"
+          ],
+          [
+            "22435",
+            "25.453707382",
+            "The characteristics, life circumstances and self-concept of 13 year olds with and without disabilities in Ireland: A secondary analysis of the Growing Up in Ireland (GUI) study",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0229599&type=printable"
+          ],
+          [
+            "60304",
+            "25.135953768",
+            "A Randomized, Single-Ascending-Dose, Ivermectin-Controlled, Double-Blind Study of Moxidectin in Onchocerca volvulus Infection",
+            "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0002953&type=printable"
+          ],
+          [
+            "1611",
+            "24.908678991",
+            "The New Unified Theory of ATP Synthesis/Hydrolysis and Muscle Contraction, Its Manifold Fundamental Consequences and Mechanistic Implications and Its Applications in Health and Disease",
+            "https://www.mdpi.com/1422-0067/9/9/1784/pdf"
+          ]
+        ],
+        "median_us": 7505
+      },
+      "quadriceps impairment COPD": {
+        "count": 11478,
+        "docs": [
+          [
+            "1",
+            "65.689259526",
+            "Factors Associated with Impairment of Quadriceps Muscle Function in Chinese Patients with Chronic Obstructive Pulmonary Disease",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0084167&type=printable"
+          ],
+          [
+            "60377",
+            "50.874979678",
+            "A prospective study on physical performance of Chinese chronic obstructive pulmonary disease males with type 2 diabetes",
+            "https://doi.org/10.1097/md.0000000000027126"
+          ],
+          [
+            "18996",
+            "47.814993968",
+            "Nutritional Status and Body Composition in Patients Suffering From Chronic Respiratory Diseases and Its Correlation With Pulmonary Rehabilitation",
+            "https://www.frontiersin.org/articles/10.3389/fresc.2021.725534/pdf"
+          ],
+          [
+            "20094",
+            "45.764029477",
+            "Muscle-Bone Crosstalk in Chronic Obstructive Pulmonary Disease",
+            "https://www.frontiersin.org/articles/10.3389/fendo.2021.724911/pdf"
+          ],
+          [
+            "15302",
+            "40.098206706",
+            "Roles of Omega-3 Polyunsaturated Fatty Acids in Managing Cognitive Impairment in Chronic Obstructive Pulmonary Disease: A Review",
+            "https://www.mdpi.com/2072-6643/15/20/4363/pdf?version=1697204675"
+          ]
+        ],
+        "median_us": 1447
+      }
+    },
+    "exact": {
+      "insulin pumps": {
+        "count": 6927,
+        "docs": [
+          [
+            "49342",
+            "41.876888948",
+            "Are Physicians in Saudi Arabia Ready for Patients with an Insulin Pump? An Examination of Physician Knowledge and Attitude",
+            "https://www.mdpi.com/1660-4601/17/24/9394/pdf"
+          ],
+          [
+            "27143",
+            "37.054439995",
+            "Insulin Pump Therapy in Type 1 Diabetes-Merging Technology with Diabetes Care",
+            "http://thescipub.com/pdf/10.3844/amjsp.2012.93.99"
+          ],
+          [
+            "10006",
+            "35.719448169",
+            "Pancreatic Beta Cell G-Protein Coupled Receptors and Second Messenger Interactions: A Systems Biology Computational Analysis",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0152869&type=printable"
+          ],
+          [
+            "22062",
+            "33.139855827",
+            "The Pancreatic β-Cell: The Perfect Redox System",
+            "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912581"
+          ],
+          [
+            "4535",
+            "31.274505292",
+            "Management and Treatment of Type 1 And 2 Diabetes: State of Art",
+            "https://iris.uniroma1.it/bitstream/11573/961352/2/Tagliente_treatment-diabetes-art_2016.pdf"
+          ]
+        ],
+        "median_us": 823
+      },
+      "asthma children": {
+        "count": 14635,
+        "docs": [
+          [
+            "15287",
+            "41.959446230",
+            "A Comprehensive Look at the Development of Asthma in Children",
+            "https://www.mdpi.com/2227-9067/11/5/581/pdf?version=1715418377"
+          ],
+          [
+            "42112",
+            "40.348670543",
+            "Impact of Air Pollution on Asthma Outcomes",
+            "https://www.mdpi.com/1660-4601/17/17/6212/pdf"
+          ],
+          [
+            "53575",
+            "40.332735774",
+            "The Benefits and Challenges of Managing Asthma in Hispanic Families in South Texas: A Mixed-Methods Study.",
+            "https://www.frontiersin.org/articles/10.3389/fpubh.2017.00150/pdf"
+          ],
+          [
+            "28821",
+            "39.138797863",
+            "Multi-Omics Profiling Approach to Asthma: An Evolving Paradigm",
+            "https://www.mdpi.com/2075-4426/12/1/66/pdf"
+          ],
+          [
+            "58287",
+            "38.555241367",
+            "Randomized trial of a portable HEPA air cleaner intervention to reduce asthma morbidity among Latino children in an agricultural community",
+            "https://ehjournal.biomedcentral.com/track/pdf/10.1186/s12940-021-00816-w"
+          ]
+        ],
+        "median_us": 1804
+      },
+      "breast cancer screening": {
+        "count": 30204,
+        "docs": [
+          [
+            "47376",
+            "44.440342060",
+            "Effect of mammography screening on stage at breast cancer diagnosis: results from the Korea National Cancer Screening Program",
+            "https://www.nature.com/articles/s41598-018-27152-3.pdf"
+          ],
+          [
+            "22056",
+            "44.246238602",
+            "Cancer Surveillance in Healthy Carriers of Germline Pathogenic Variants in BRCA1/2: A Review of Secondary Prevention Guidelines",
+            "https://downloads.hindawi.com/journals/jo/2020/9873954.pdf"
+          ],
+          [
+            "7265",
+            "43.839974644",
+            "The Influence of Sociodemographic Factors on Women’s Breast Cancer Screening in Accra, Ghana",
+            "http://journals.iupui.edu/index.php/advancesinsocialwork/article/download/23663/23521"
+          ],
+          [
+            "46524",
+            "43.009215794",
+            "Invasive breast cancer and breast cancer death after non-screen detected ductal carcinoma in situ from 1990 to 2018 in England: population based cohort study",
+            "https://www.bmj.com/content/bmj/384/bmj-2023-075498.full.pdf"
+          ],
+          [
+            "59167",
+            "41.784825478",
+            "Artificial Intelligence Applications in Breast Imaging: Current Status and Future Directions",
+            "https://doi.org/10.3390/diagnostics13122041"
+          ]
+        ],
+        "median_us": 4204
+      },
+      "kidney transplants": {
+        "count": 8807,
+        "docs": [
+          [
+            "10741",
+            "44.458352701",
+            "The organization of the human organ trade: a comparative crime script analysis",
+            "https://link.springer.com/content/pdf/10.1007/s10611-022-10068-5.pdf"
+          ],
+          [
+            "36005",
+            "37.514549662",
+            "Quantitative research on kidney transplants over 10 years in Brazil",
+            "https://www.researchsquare.com/article/rs-677606/v1.pdf?c=1631886963000"
+          ],
+          [
+            "4582",
+            "37.400641354",
+            "Characteristics of Kidney Recipients of High Kidney Donor Profile Index Kidneys as Identified by Machine Learning Consensus Clustering",
+            "https://www.mdpi.com/2075-4426/12/12/1992/pdf?version=1669904788"
+          ],
+          [
+            "62848",
+            "34.098423098",
+            "The Morality of Kidney Sales: When Caring for the Seller’s Dignity Has Moral Costs",
+            "https://link.springer.com/content/pdf/10.1007/s11673-023-10231-0.pdf"
+          ],
+          [
+            "41444",
+            "33.370136349",
+            "Killer Cell Immunoglobulin-like Receptors (KIR) and Human Leucocyte Antigen C (HLA-C) Increase the Risk of Long-Term Chronic Liver Graft Rejection",
+            "https://www.mdpi.com/1422-0067/23/20/12155/pdf?version=1665568974"
+          ]
+        ],
+        "median_us": 1292
+      },
+      "multiple sclerosis": {
+        "count": 36567,
+        "docs": [
+          [
+            "30155",
+            "32.645989089",
+            "Erythrocyte microRNAs show biomarker potential and implicate multiple sclerosis susceptibility genes",
+            "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ctm2.22"
+          ],
+          [
+            "39805",
+            "31.779354126",
+            "A potential protective role of the nuclear receptor-related factor 1 (Nurr1) in multiple sclerosis motor cortex: a neuropathological study",
+            "https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcad072/49551751/fcad072.pdf"
+          ],
+          [
+            "54753",
+            "30.551245656",
+            "Imaging Surrogates of Disease Activity in Neuromyelitis Optica Allow Distinction from Multiple Sclerosis",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0137715&type=printable"
+          ],
+          [
+            "18148",
+            "29.219544990",
+            "Cytokine Profile in Patients with Multiple Sclerosis Following Exercise: A Systematic Review of Randomized Clinical Trials",
+            "https://www.mdpi.com/1660-4601/19/13/8151/pdf?version=1656985942"
+          ],
+          [
+            "55740",
+            "27.058014669",
+            "Association between vitamin D deficiency and multiple sclerosis- MRI significance: A scoping review",
+            "https://doi.org/10.1016/j.heliyon.2023.e15754"
+          ]
+        ],
+        "median_us": 4291
+      },
+      "diabetes retinopathy": {
+        "count": 13151,
+        "docs": [
+          [
+            "15905",
+            "39.058265934",
+            "Pathophysiology of Diabetic Retinopathy",
+            "http://downloads.hindawi.com/archive/2013/343560.pdf"
+          ],
+          [
+            "43013",
+            "38.338964959",
+            "Vitamin D Deficiency Is Associated with the Presence and Severity of Diabetic Retinopathy in Type 2 Diabetes Mellitus",
+            "http://downloads.hindawi.com/journals/jdr/2015/374178.pdf"
+          ],
+          [
+            "43853",
+            "36.776921473",
+            "Retinal Inflammation, Oxidative Stress, and Vascular Impairment Is Ablated in Diabetic Mice Receiving XMD8-92 Treatment",
+            "https://www.frontiersin.org/articles/10.3389/fphar.2021.732630/pdf"
+          ],
+          [
+            "41247",
+            "36.766231313",
+            "Identification of Diabetic Retinopathy Genes through a Genome-Wide Association Study among Mexican-Americans from Starr County, Texas",
+            "https://downloads.hindawi.com/journals/joph/2010/861291.pdf"
+          ],
+          [
+            "617",
+            "35.950547568",
+            "SGLT2 Inhibitors, GLP-1 Agonists, and DPP-4 Inhibitors in Diabetes and Microvascular Complications: A Review",
+            "https://downloads.hindawi.com/journals/ije/2020/1762164.pdf"
+          ]
+        ],
+        "median_us": 1585
+      },
+      "malaria vaccines": {
+        "count": 4308,
+        "docs": [
+          [
+            "53509",
+            "47.440492819",
+            "Malaria Vaccines: From the Past towards the mRNA Vaccine Era",
+            "https://www.mdpi.com/2076-393X/11/9/1452/pdf?version=1693792266"
+          ],
+          [
+            "39907",
+            "40.920676284",
+            "WHO policy development processes for a new vaccine: case study of malaria vaccines",
+            "https://malariajournal.biomedcentral.com/track/pdf/10.1186/1475-2875-9-182"
+          ],
+          [
+            "9431",
+            "38.337424169",
+            "The Effect of Previous Exposure to Malaria Infection and Clinical Malaria Episodes on the Immune Response to the Two-Dose Ad26.ZEBOV, MVA-BN-Filo Ebola Vaccine Regimen",
+            "https://www.mdpi.com/2076-393X/11/8/1317/pdf?version=1690959373"
+          ],
+          [
+            "29350",
+            "37.470206905",
+            "Assessment of Humoral Immune Responses to Blood-Stage Malaria Antigens following ChAd63-MVA Immunization, Controlled Human Malaria Infection and Natural Exposure",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0107903&type=printable"
+          ],
+          [
+            "35648",
+            "35.906358244",
+            "Review Plasmodium vivax Controlled Human Malaria Infection – Progress and Prospects",
+            "http://www.cell.com/article/S1471492216301957/pdf"
+          ]
+        ],
+        "median_us": 537
+      },
+      "hip fractures": {
+        "count": 3758,
+        "docs": [
+          [
+            "33940",
+            "57.484012168",
+            "Osteoporosis in the European Union: medical management, epidemiology and economic burden",
+            "https://link.springer.com/content/pdf/10.1007/s11657-013-0136-1.pdf"
+          ],
+          [
+            "17372",
+            "46.790641199",
+            "Nutrition, Vitamin D, and Calcium in Elderly Patients before and after a Hip Fracture and Their Impact on the Musculoskeletal System: A Narrative Review",
+            "https://www.mdpi.com/2072-6643/16/11/1773/pdf?version=1717580678"
+          ],
+          [
+            "13212",
+            "45.158721693",
+            "Incidence of Fractures Before and After Dialysis Initiation",
+            "https://asbmr.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbmr.4141"
+          ],
+          [
+            "26986",
+            "43.872340216",
+            "THE MANAGEMENT OF FRAGILITY FRACTURES OF THE HIP: A QUALITY ASSESSMENT PROJECT",
+            "http://www.scielo.org.za/pdf/saoj/v16n3/06.pdf"
+          ],
+          [
+            "17920",
+            "42.979280103",
+            "Progress in osteoporosis and fracture prevention: focus on postmenopausal women",
+            "https://arthritis-research.biomedcentral.com/track/pdf/10.1186/ar2815"
+          ]
+        ],
+        "median_us": 452
+      },
+      "stroke && rehabilitation": {
+        "count": 790,
+        "docs": [
+          [
+            "62891",
+            "43.157107379",
+            "Using experience-based co-design to develop mobile/tablet applications to support a person-centred and empowering stroke rehabilitation",
+            "https://researchinvolvement.biomedcentral.com/counter/pdf/10.1186/s40900-023-00472-z"
+          ],
+          [
+            "39941",
+            "40.161392710",
+            "A Construction Method of Lower Limb Rehabilitation Robot with Remote Control System",
+            "https://www.mdpi.com/2076-3417/11/2/867/pdf"
+          ],
+          [
+            "37268",
+            "40.015626180",
+            "Rehabilitation of gait after stroke: a review towards a top-down approach",
+            "https://jneuroengrehab.biomedcentral.com/track/pdf/10.1186/1743-0003-8-66"
+          ],
+          [
+            "15874",
+            "39.532625606",
+            "Towards a better integrated stroke care: the development of integrated stroke care in the southern part of the Netherlands during the last 15 years (Special 10th Anniversary Edition paper).",
+            "http://www.ijic.org/articles/10.5334/ijic.744/galley/1556/download/"
+          ],
+          [
+            "28180",
+            "38.417111238",
+            "Motivational strategies used by health care professionals in stroke survivors in rehabilitation: a scoping review of experimental studies",
+            "https://www.frontiersin.org/articles/10.3389/fmed.2024.1384414/pdf?isPublishedV2=False"
+          ]
+        ],
+        "median_us": 282
+      },
+      "(asthma || allergy) !children": {
+        "count": 2308,
+        "docs": [
+          [
+            "27896",
+            "40.153358753",
+            "Combinations of self‐reported rhinitis, conjunctivitis, and asthma predicts IgE sensitization in more than 25,000 Danes",
+            "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/clt2.12013"
+          ],
+          [
+            "19791",
+            "38.717125068",
+            "Multiple manifestations of uncontrolled asthma increase the risk of severe COVID-19",
+            "https://doi.org/10.1016/j.rmed.2023.107308"
+          ],
+          [
+            "56924",
+            "38.163032177",
+            "Endogenous and exogenous sex steroid hormones in asthma and allergy in females: A systematic review and meta-analysis",
+            "http://www.jacionline.org/article/S0091674917330099/pdf"
+          ],
+          [
+            "1634",
+            "35.650038801",
+            "Fungal Allergen and Mold Allergy Diagnosis: Role and Relevance of Alternaria alternata Alt a 1 Protein Family",
+            "https://www.mdpi.com/2309-608X/8/3/277/pdf"
+          ],
+          [
+            "36296",
+            "35.557027187",
+            "Exploring rare and low-frequency variants in the Saguenay–Lac-Saint-Jean population identified genes associated with asthma and allergy traits",
+            "https://www.nature.com/articles/s41431-018-0266-4.pdf"
+          ]
+        ],
+        "median_us": 461
+      },
+      "the || and || of": {
+        "count": 63084,
+        "docs": [
+          [
+            "20740",
+            "25.764000673",
+            "The Effectiveness of a Care Transitions and Rapid Response Nurse Intervention at Reducing Readmissions and Emergency Department Use for High Risk Patients: A Mixed Methods Study",
+            "https://doi.org/10.4172/2167-1168.1000429"
+          ],
+          [
+            "34255",
+            "25.463655340",
+            "Proceedings of the 8th International Conference on Children's Health and the Environment",
+            "https://www.journalhealthpollution.org/doi/pdf/10.5696/2156-9614-6.12.S1"
+          ],
+          [
+            "22435",
+            "25.453707382",
+            "The characteristics, life circumstances and self-concept of 13 year olds with and without disabilities in Ireland: A secondary analysis of the Growing Up in Ireland (GUI) study",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0229599&type=printable"
+          ],
+          [
+            "60304",
+            "25.135953768",
+            "A Randomized, Single-Ascending-Dose, Ivermectin-Controlled, Double-Blind Study of Moxidectin in Onchocerca volvulus Infection",
+            "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0002953&type=printable"
+          ],
+          [
+            "1611",
+            "24.908678991",
+            "The New Unified Theory of ATP Synthesis/Hydrolysis and Muscle Contraction, Its Manifold Fundamental Consequences and Mechanistic Implications and Its Applications in Health and Disease",
+            "https://www.mdpi.com/1422-0067/9/9/1784/pdf"
+          ]
+        ],
+        "median_us": 7798
+      },
+      "quadriceps impairment COPD": {
+        "count": 10481,
+        "docs": [
+          [
+            "1",
+            "66.131575559",
+            "Factors Associated with Impairment of Quadriceps Muscle Function in Chinese Patients with Chronic Obstructive Pulmonary Disease",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0084167&type=printable"
+          ],
+          [
+            "60377",
+            "51.068657289",
+            "A prospective study on physical performance of Chinese chronic obstructive pulmonary disease males with type 2 diabetes",
+            "https://doi.org/10.1097/md.0000000000027126"
+          ],
+          [
+            "18996",
+            "48.153287924",
+            "Nutritional Status and Body Composition in Patients Suffering From Chronic Respiratory Diseases and Its Correlation With Pulmonary Rehabilitation",
+            "https://www.frontiersin.org/articles/10.3389/fresc.2021.725534/pdf"
+          ],
+          [
+            "20094",
+            "45.941014347",
+            "Muscle-Bone Crosstalk in Chronic Obstructive Pulmonary Disease",
+            "https://www.frontiersin.org/articles/10.3389/fendo.2021.724911/pdf"
+          ],
+          [
+            "15302",
+            "40.496818428",
+            "Roles of Omega-3 Polyunsaturated Fatty Acids in Managing Cognitive Impairment in Chronic Obstructive Pulmonary Disease: A Review",
+            "https://www.mdpi.com/2072-6643/15/20/4363/pdf?version=1697204675"
+          ]
+        ],
+        "median_us": 1245
+      }
+    },
+    "boolean": {
+      "insulin pumps": {
+        "count": 473,
+        "docs": [
+          [
+            "23",
+            "0.000000000",
+            "Lead in Mexican Children: Pottery Use Slows Reductions in Blood",
+            "https://ehp.niehs.nih.gov/doi/pdf/10.1289/ehp.112-1247400"
+          ],
+          [
+            "35",
+            "0.000000000",
+            "Complications of Non-Alcoholic Fatty Liver Disease in Extrahepatic Organs",
+            "https://www.mdpi.com/2075-4418/10/11/912/pdf"
+          ],
+          [
+            "189",
+            "0.000000000",
+            "The m.9143T>C Variant: Recurrent Infections and Immunodeficiency as an Extension of the Phenotypic Spectrum in MT-ATP6 Mutations?",
+            "https://www.mdpi.com/2079-9721/8/2/19/pdf"
+          ],
+          [
+            "208",
+            "0.000000000",
+            "Tamoxifen resistance mechanisms in breast cancer treatment",
+            "https://zenodo.org/record/4318628/files/WJARR-2020-0429.pdf"
+          ],
+          [
+            "491",
+            "0.000000000",
+            "Dynamic Targeting in Cancer Treatment",
+            "https://www.frontiersin.org/articles/10.3389/fphys.2019.00096/pdf"
+          ]
+        ],
+        "median_us": 182
+      },
+      "asthma children": {
+        "count": 1048,
+        "docs": [
+          [
+            "56",
+            "0.000000000",
+            "Diesel exhaust and asthma: hypotheses and molecular mechanisms of action.",
+            "https://doi.org/10.1289/ehp.02110s1103"
+          ],
+          [
+            "94",
+            "0.000000000",
+            "Quality of life measures in Italian children with atopic dermatitis and their families",
+            "https://ijponline.biomedcentral.com/track/pdf/10.1186/1824-7288-37-59"
+          ],
+          [
+            "221",
+            "0.000000000",
+            "Changes in the medical admissions and mortality amongst children in four South African hospitals following the COVID-19 pandemic: A five-year review",
+            "https://doi.org/10.1371/journal.pgph.0002829"
+          ],
+          [
+            "242",
+            "0.000000000",
+            "Dysanapsis is differentially related to lung function trajectories with distinct structural and functional patterns in COPD and variable risk for adverse outcomes",
+            "http://www.thelancet.com/article/S2589537023005850/pdf"
+          ],
+          [
+            "245",
+            "0.000000000",
+            "Impact of child development at primary school entry on adolescent health—protocol for a participatory systematic review",
+            "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-021-01694-6"
+          ]
+        ],
+        "median_us": 183
+      },
+      "breast cancer screening": {
+        "count": 2741,
+        "docs": [
+          [
+            "13",
+            "0.000000000",
+            "Diseases and health risks associated with obesity",
+            "https://www.oatext.com/pdf/IOD-4-200.pdf"
+          ],
+          [
+            "35",
+            "0.000000000",
+            "Complications of Non-Alcoholic Fatty Liver Disease in Extrahepatic Organs",
+            "https://www.mdpi.com/2075-4418/10/11/912/pdf"
+          ],
+          [
+            "74",
+            "0.000000000",
+            "Online public interest in common malignancies and cancer screening during the COVID-19 pandemic in the United States",
+            "https://doi.org/10.18053/jctres.07.202106.004"
+          ],
+          [
+            "160",
+            "0.000000000",
+            "Lycorine inhibits glioblastoma multiforme growth through EGFR suppression",
+            "https://doi.org/10.1186/s13046-018-0785-4"
+          ],
+          [
+            "167",
+            "0.000000000",
+            "Small intestinal neuroendocrine tumours",
+            "https://www.qeios.com/read/7HDG77/pdf"
+          ]
+        ],
+        "median_us": 527
+      },
+      "kidney transplants": {
+        "count": 1107,
+        "docs": [
+          [
+            "108",
+            "0.000000000",
+            "In Vitro Antifungal Activity of Sertraline and Synergistic Effects in Combination with Antifungal Drugs against Planktonic Forms and Biofilms of Clinical Trichosporon asahii Isolates",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0167903&type=printable"
+          ],
+          [
+            "167",
+            "0.000000000",
+            "Small intestinal neuroendocrine tumours",
+            "https://www.qeios.com/read/7HDG77/pdf"
+          ],
+          [
+            "388",
+            "0.000000000",
+            "Pro-inflammatory cytokines and bone fractures in CKD patients. An exploratory single centre study",
+            "https://bmcnephrol.biomedcentral.com/track/pdf/10.1186/1471-2369-13-134"
+          ],
+          [
+            "435",
+            "0.000000000",
+            "Seven Faces of A Fatwa: Organ Transplantation and Islam",
+            "https://www.mdpi.com/2077-1444/11/2/99/pdf?version=1582545439"
+          ],
+          [
+            "512",
+            "0.000000000",
+            "Qualitative analysis of the deposit of collagen in bladder suture of rats treated with tacrolimus combined with mycophenolate-mofetil",
+            "https://www.scielo.br/j/ibju/a/tcvrbDT8SjxcSRjpZw43kyN/?format=pdf&lang=en"
+          ]
+        ],
+        "median_us": 236
+      },
+      "multiple sclerosis": {
+        "count": 2278,
+        "docs": [
+          [
+            "39",
+            "0.000000000",
+            "Intrathecal Th17- and B cell-associated cytokine and chemokine responses in relation to clinical outcome in Lyme neuroborreliosis: a large retrospective study",
+            "https://jneuroinflammation.biomedcentral.com/track/pdf/10.1186/s12974-017-0789-6"
+          ],
+          [
+            "43",
+            "0.000000000",
+            "Assessment and Management of Older People in the General Hospital Setting",
+            "https://www.intechopen.com/citation-pdf-url/51670"
+          ],
+          [
+            "49",
+            "0.000000000",
+            "Influence of Environment and Lifestyle on Incidence and Progress of Amyotrophic Lateral Sclerosis in A German ALS Population",
+            "http://www.aginganddisease.org/EN/article/downloadArticleFile.do?attachType=PDF&id=147742"
+          ],
+          [
+            "72",
+            "0.000000000",
+            "Whole Blood Gene Expression Profiling in Preclinical and Clinical Cattle Infected with Atypical Bovine Spongiform Encephalopathy",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0153425&type=printable"
+          ],
+          [
+            "124",
+            "0.000000000",
+            "Neuropathic Pain in Neurologic Disorders: A Narrative Review",
+            "https://www.cureus.com/articles/86853-neuropathic-pain-in-neurologic-disorders-a-narrative-review.pdf"
+          ]
+        ],
+        "median_us": 538
+      },
+      "diabetes retinopathy": {
+        "count": 737,
+        "docs": [
+          [
+            "5",
+            "0.000000000",
+            "Retinal Vessel Density in Age-Related Macular Degeneration Patients with Geographic Atrophy",
+            "https://www.mdpi.com/2077-0383/11/6/1501/pdf"
+          ],
+          [
+            "19",
+            "0.000000000",
+            "Evaluating Cataract Surgical Rate through Smart Partnership between Ministry of Health, Malaysia and Federal Territory Islamic Religious Council",
+            "https://www.mdpi.com/2305-6320/10/1/12/pdf?version=1673522473"
+          ],
+          [
+            "288",
+            "0.000000000",
+            "Design, Synthesis and Antidiabetic, Cardiomyopathy Studies of Cinnamic Acid-Amino Acid Hybrid Analogs",
+            "https://www.omicsonline.org/open-access/design-synthesis-and-antidiabetic-cardiomyopathy-studies-of-cinnamic-acidamino-acid-hybrid-analogs-2161-0444.1000345.pdf"
+          ],
+          [
+            "442",
+            "0.000000000",
+            "The Relationship between Stress and Diabetes Mellitus",
+            "https://www.avensonline.org/wp-content/uploads/JNP-2332-3469-03-0018.pdf"
+          ],
+          [
+            "524",
+            "0.000000000",
+            "Association between alleles, haplotypes, and amino acid variations in HLA class II genes and type 1 diabetes in Kuwaiti children",
+            "https://www.frontiersin.org/articles/10.3389/fimmu.2023.1238269/pdf"
+          ]
+        ],
+        "median_us": 290
+      },
+      "malaria vaccines": {
+        "count": 449,
+        "docs": [
+          [
+            "220",
+            "0.000000000",
+            "Immune responses associated with protection induced by chemoattenuated PfSPZ vaccine in malaria-naive Europeans",
+            "https://doi.org/10.1172/jci.insight.170210"
+          ],
+          [
+            "318",
+            "0.000000000",
+            "A Comprehensive Analysis of Plasmodium Circumsporozoite Protein Binding to Hepatocytes",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0161607&type=printable"
+          ],
+          [
+            "384",
+            "0.000000000",
+            "Antiplasmodial activity of chalcone derivatives compound through phagocytosis of kupffer cells in experimental malaria hosts",
+            "https://doi.org/10.15562/bmj.v9i3.2021"
+          ],
+          [
+            "467",
+            "0.000000000",
+            "Influence of blood group, Glucose-6-phosphate dehydrogenase and Haemoglobin genotype on Falciparum malaria in children in Vihiga highland of Western Kenya",
+            "https://bmcinfectdis.biomedcentral.com/track/pdf/10.1186/s12879-020-05216-y"
+          ],
+          [
+            "534",
+            "0.000000000",
+            "Pharmacokinetics and pharmacodynamics of azithromycin in severe malaria bacterial co-infection in African children (TABS-PKPD): a protocol for a Phase II randomised controlled trial",
+            "https://doi.org/10.12688/wellcomeopenres.16968.2"
+          ]
+        ],
+        "median_us": 134
+      },
+      "hip fractures": {
+        "count": 830,
+        "docs": [
+          [
+            "43",
+            "0.000000000",
+            "Assessment and Management of Older People in the General Hospital Setting",
+            "https://www.intechopen.com/citation-pdf-url/51670"
+          ],
+          [
+            "47",
+            "0.000000000",
+            "Changes in Vertebral Marrow Fat Fraction Using 3D Fat Analysis & Calculation Technique Imaging Sequence in Aromatase Inhibitor-Treated Breast Cancer Women",
+            "https://www.frontiersin.org/articles/10.3389/fendo.2022.931231/pdf"
+          ],
+          [
+            "116",
+            "0.000000000",
+            "Treatment of giant cell tumor of bone: Current concepts",
+            "https://europepmc.org/articles/pmc2989131"
+          ],
+          [
+            "127",
+            "0.000000000",
+            "HIV Infection and Bone Abnormalities",
+            "https://openorthopaedicsjournal.com/VOLUME/11/PAGE/777/PDF/"
+          ],
+          [
+            "172",
+            "0.000000000",
+            "A Non-Invasive Medical Device for Parkinson’s Patients with Episodes of Freezing of Gait",
+            "https://doi.org/10.3390/s19030737"
+          ]
+        ],
+        "median_us": 142
+      },
+      "stroke && rehabilitation": {
+        "count": 818,
+        "docs": [
+          [
+            "4",
+            "0.000000000",
+            "A specialized post-anaesthetic care unit improves fast-track management in cardiac surgery: a prospective randomized trial",
+            "https://ccforum.biomedcentral.com/track/pdf/10.1186/s13054-014-0468-2"
+          ],
+          [
+            "40",
+            "0.000000000",
+            "Dementia, Depression, and Associated Brain Inflammatory Mechanisms after Spinal Cord Injury",
+            "https://www.mdpi.com/2073-4409/9/6/1420/pdf"
+          ],
+          [
+            "43",
+            "0.000000000",
+            "Assessment and Management of Older People in the General Hospital Setting",
+            "https://www.intechopen.com/citation-pdf-url/51670"
+          ],
+          [
+            "48",
+            "0.000000000",
+            "Motor imagery ability in children and adolescents with cerebral palsy: a systematic review and evidence map",
+            "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1325548/pdf"
+          ],
+          [
+            "369",
+            "0.000000000",
+            "New Onset Refractory Status Epilepticus in an Adult Patient with Autoimmune Encephalitis Responding to Vitamin B6 Pyridoxine",
+            "http://juniperpublishers.com/oajnn/pdf/OAJNN.MS.ID.555865.pdf"
+          ]
+        ],
+        "median_us": 184
+      },
+      "(asthma || allergy) !children": {
+        "count": 2601,
+        "docs": [
+          [
+            "26",
+            "0.000000000",
+            "Exhaled Aerosol Pattern Discloses Lung Structural Abnormality: A Sensitivity Study Using Computational Modeling and Fractal Analysis",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0104682&type=printable"
+          ],
+          [
+            "35",
+            "0.000000000",
+            "Complications of Non-Alcoholic Fatty Liver Disease in Extrahepatic Organs",
+            "https://www.mdpi.com/2075-4418/10/11/912/pdf"
+          ],
+          [
+            "76",
+            "0.000000000",
+            "Fungal–Bacterial Co-Infections and Super-Infections among Hospitalized COVID-19 Patients: A Systematic Review",
+            "https://doi.org/10.3390/jof9060598"
+          ],
+          [
+            "89",
+            "0.000000000",
+            "Angiogenesis, Lymphangiogenesis, and Inflammation in Chronic Obstructive Pulmonary Disease (COPD): Few Certainties and Many Outstanding Questions",
+            "https://www.mdpi.com/2073-4409/11/10/1720/pdf?version=1653374158"
+          ],
+          [
+            "122",
+            "0.000000000",
+            "Randomised controlled trial of the effect, cost and acceptability of a bronchiectasis self-management intervention",
+            "https://journals.sagepub.com/doi/pdf/10.1177/1479973120948077"
+          ]
+        ],
+        "median_us": 305
+      },
+      "the || and || of": {
+        "count": 63084,
+        "docs": [
+          [
+            "1",
+            "0.000000000",
+            "Factors Associated with Impairment of Quadriceps Muscle Function in Chinese Patients with Chronic Obstructive Pulmonary Disease",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0084167&type=printable"
+          ],
+          [
+            "2",
+            "0.000000000",
+            "Non-invasive monitoring of glucocorticoid metabolite concentrations in urine and faeces of the Sungazer (Smaug giganteus)",
+            "https://doi.org/10.7717/peerj.6132"
+          ],
+          [
+            "3",
+            "0.000000000",
+            "The System Profile of Renal Drug Transporters in Tubulointerstitial Fibrosis Model and Consequent Effect on Pharmacokinetics",
+            "https://www.mdpi.com/1420-3049/27/3/704/pdf"
+          ],
+          [
+            "4",
+            "0.000000000",
+            "A specialized post-anaesthetic care unit improves fast-track management in cardiac surgery: a prospective randomized trial",
+            "https://ccforum.biomedcentral.com/track/pdf/10.1186/s13054-014-0468-2"
+          ],
+          [
+            "5",
+            "0.000000000",
+            "Retinal Vessel Density in Age-Related Macular Degeneration Patients with Geographic Atrophy",
+            "https://www.mdpi.com/2077-0383/11/6/1501/pdf"
+          ]
+        ],
+        "median_us": 1372
+      },
+      "quadriceps impairment COPD": {
+        "count": 9,
+        "docs": [
+          [
+            "1",
+            "0.000000000",
+            "Factors Associated with Impairment of Quadriceps Muscle Function in Chinese Patients with Chronic Obstructive Pulmonary Disease",
+            "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0084167&type=printable"
+          ],
+          [
+            "18996",
+            "0.000000000",
+            "Nutritional Status and Body Composition in Patients Suffering From Chronic Respiratory Diseases and Its Correlation With Pulmonary Rehabilitation",
+            "https://www.frontiersin.org/articles/10.3389/fresc.2021.725534/pdf"
+          ],
+          [
+            "20094",
+            "0.000000000",
+            "Muscle-Bone Crosstalk in Chronic Obstructive Pulmonary Disease",
+            "https://www.frontiersin.org/articles/10.3389/fendo.2021.724911/pdf"
+          ],
+          [
+            "22187",
+            "0.000000000",
+            "Effects of high intensity interval training on exercise capacity in people with cystic fibrosis: study protocol for a randomised controlled trial",
+            "https://bmcsportsscimedrehabil.biomedcentral.com/track/pdf/10.1186/s13102-018-0108-2"
+          ],
+          [
+            "28424",
+            "0.000000000",
+            "Vitamin D and Physical Activity Vitamin D and Physical Activity",
+            "https://www.intechopen.com/citation-pdf-url/52311"
+          ]
+        ],
+        "median_us": 174
+      }
+    }
+  }
+}
